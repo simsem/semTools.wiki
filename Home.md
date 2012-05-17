@@ -1,6 +1,11 @@
 # semTools: Useful tools for structural equation modeling
 
-Useful tools
+The objective of this package is to collect useful functions for structural equation modeling. Everyone is invited to send functions to us and we will maintain the functions for you. Currently, this package has a function for computing additional fit indices (e.g., AGFI or AIC\*) and orthogonalization. We plan to add more functions later, such as
+
+* Multivariate normality test
+* Checking whether a specified model is identified
+* Latent interaction and probing interaction
+* Quantifying Parsimony
 
 ## Developer
 Everyone is invited to be a developer!
@@ -12,10 +17,10 @@ Patrick Miller
 
 Alexander Schoemann
 
-Yves Rosseel
+[Yves Rosseel](http://lavaan.ugent.be/)
 
 ## Program
-The project is still under development. The package can be installed by coping this line into the R program:
+The project is still under development. The package can be installed by copying this line into the R program:
 
 `install.packages("semTools", repos="http://rweb.quant.ku.edu/kran")`
 
@@ -29,14 +34,9 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 
 * [The semTools R documentaion](http://dl.dropbox.com/u/15234014/semTools-manual.pdf)
 
-## Presentation
-
-NA
-
 ## Version History
 
-* [Version History](https://github.com/simsem/simsem/wiki/Version-History-%28Official%29)
-* [Version History in Technical Details](https://github.com/simsem/simsem/wiki/Version-History-%28Technical%29)
+* [Version History](https://github.com/simsem/semTools/wiki/Version-History)
 
 ## Acknowledgement
 
