@@ -15,7 +15,7 @@ Everyone is invited to be a developer!
 
 Patrick Miller
 
-Alexander Schoemann
+[Alexander Schoemann] [https://sites.google.com/site/alexandermschoemann/home]
 
 [Yves Rosseel](http://lavaan.ugent.be/)
 
