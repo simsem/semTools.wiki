@@ -1,6 +1,6 @@
 # semTools: Useful tools for structural equation modeling
 
-The objective of this package is to collect useful functions for structural equation modeling. Everyone is invited to send functions to us and we will maintain the functions for you. Currently, this package has a function for computing additional fit indices (e.g., AGFI or AIC\*) and orthogonalization. We plan to add more functions later, such as
+The goal of this package is to collect useful functions for structural equation modeling in a single, easily accessible place. Everyone is invited to send functions to us and we will maintain the functions for you. Currently, this package has functions for computing additional fit indices (e.g., AGFI or AIC\*), automating multiple imputation in conjunction with lavaan and orthogonalization. We plan to add more functions later, such as
 
 * Multivariate normality test
 * Checking whether a specified model is identified
@@ -22,7 +22,7 @@ Alexander Schoemann
 ## Program
 The project is still under development. The package can be installed by copying this line into the R program:
 
-`install.packages("semTools", repos="http://rweb.quant.ku.edu/kran")`
+`install.packages("semTools")`
 
 Note that the R program in your machine should be at least in the version 2.15. The _lavaan_ package should also be installed.
 
