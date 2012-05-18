@@ -1,3 +1,7 @@
+## semTools, Version 0.1-0 05/18/12
+
+Upload the package to CRAN. Make this package compatible with the **lavaan 0.4-14**.
+
 ## semTools, Version 0.0-3 05/15/12
 
 The **orthogonize**, **runMI**, and related functions are added.
