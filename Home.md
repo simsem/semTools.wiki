@@ -26,7 +26,9 @@ The project is still under development. The package can be installed by copying 
 
 Note that the R program in your machine should be at least in the version 2.15. The _lavaan_ package should also be installed.
 
-If you are interested in the source code, please click the code tab.
+If you are interested in the source code, please click the code tab. You may install the testing recently developed version by copying this line into R program:
+
+`install.packages("semTools", repos="http://rweb.quant.ku.edu/kran")`
 
 Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.edu).
 
