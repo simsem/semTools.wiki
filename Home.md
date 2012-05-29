@@ -7,10 +7,10 @@ The goal of this package is to collect useful functions for structural equation 
 * Latent interaction and probing interaction
 * Quantifying Parsimony
 
-## Developer
+## Developers
 Everyone is invited to be a developer! [Here](a) is the list of current developers.
 
-## Maintainer
+## Maintainers
 [Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
 
 Patrick Miller
