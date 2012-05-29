@@ -8,7 +8,7 @@ The goal of this package is to collect useful functions for structural equation 
 * Quantifying Parsimony
 
 ## Developer
-Everyone is invited to be a developer!
+Everyone is invited to be a developer! [Here](a) is the list of current developers.
 
 ## Maintainer
 [Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
@@ -18,6 +18,10 @@ Patrick Miller
 [Alexander Schoemann] (https://sites.google.com/site/alexandermschoemann/home)
 
 [Yves Rosseel](http://lavaan.ugent.be/)
+
+Terry Jorgensen
+
+Scott Drotar
 
 ## Program
 The project is still under development. The package can be installed by copying this line into the R program:
