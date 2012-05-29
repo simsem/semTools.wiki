@@ -1,3 +1,7 @@
+## semTools, Version 0.1-1 05/28/12
+
+This version is available on KRAN only. The **runMI** function is able to take multiply imputed dataset.
+
 ## semTools, Version 0.1-0 05/18/12
 
 Upload the package to CRAN. Make this package compatible with the **lavaan 0.4-14**.
