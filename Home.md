@@ -1,6 +1,6 @@
 # semTools: Useful tools for structural equation modeling
 
-The goal of this package is to collect useful functions for structural equation modeling in a single, easily accessible place. Everyone is invited to send functions to us and we will maintain the functions for you. Currently, this package has functions for computing additional fit indices (e.g., AGFI or AIC\*), automating multiple imputation in conjunction with lavaan and orthogonalization. We plan to add more functions later, such as
+The goal of this package is to collect useful functions for structural equation modeling in a single, easily accessible place. Everyone is invited to send functions to us and we will maintain the functions for you. Currently, this package has functions for computing additional fit indices (e.g., AGFI or AIC\*), automating multiple imputation in conjunction with lavaan, model evaluation by the modification indices and their power approach, and orthogonalization. We plan to add more functions later, such as
 
 * Multivariate normality test
 * Checking whether a specified model is identified
@@ -34,7 +34,7 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 
 ## Materials
 
-* [The semTools R documentaion](http://dl.dropbox.com/u/15234014/semTools-manual.pdf)
+* [The semTools R documentaion](https://github.com/simsem/semTools/raw/master/semTools.Rcheck/semTools-manual.pdf)
 
 ## Version History
 
