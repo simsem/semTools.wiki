@@ -1,4 +1,8 @@
-## semTools, Version 0.1-3 06/05/12
+## semTools, Version 0.1-4 06/05/12
+
+This version is available on KRAN only. Add the **monteCarloMed** function to takes an expression for an indirect effect, the parameters and standard errors associated with the expression and returns a confidence interval based on a Monte Carlo test of mediation (MacKinnon, Lockwood, & Williams, 2004).
+
+## semTools, Version 0.1-3 06/04/12
 
 This version is available on KRAN only. Add the **parcelAllocation** function to generate a given number of randomly generated item-to-parcel allocations, fit a model to each allocation, and provide averaged results over all allocations (Sterba, 2011).
 
