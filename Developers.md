@@ -2,9 +2,17 @@
 
 Aaron Boulton
 
+## C
+
+[Donna L. Coffman](http://methodology.psu.edu/people/dcoffman)
+
 ## D 
 
 Scott Drotar
+
+## E
+
+[Craig Enders](https://webapp4.asu.edu/directory/person/839490)
 
 ## J
 
@@ -17,6 +25,7 @@ Patrick Miller
 ## P
 
 [Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
+[Kristopher J. Preacher](http://quantpsy.org/)
 
 ## Q
 
