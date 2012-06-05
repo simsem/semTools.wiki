@@ -18,6 +18,10 @@ Patrick Miller
 
 [Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
 
+## Q
+
+Corbin Quick
+
 ## R
 
 [Mijke Rhemtulla] (http://www2.psych.ubc.ca/~mijke/)
