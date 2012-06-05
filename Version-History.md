@@ -1,3 +1,7 @@
+## semTools, Version 0.1-3 06/05/12
+
+This version is available on KRAN only. Add the **parcelAllocation** function to generate a given number of randomly generated item-to-parcel allocations, fit a model to each allocation, and provide averaged results over all allocations (Sterba, 2011).
+
 ## semTools, Version 0.1-2 05/31/12
 
 This version is available on KRAN only. Add the **plotRMSEApower** function to plot the power curve of RMSEA and the **miPowerFit** function to evaluate model fit using Saris, Satorra, and van der Veld (2009) method.
