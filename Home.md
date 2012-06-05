@@ -8,7 +8,7 @@ The goal of this package is to collect useful functions for structural equation 
 * Quantifying Parsimony
 
 ## Developers
-Everyone is invited to be a developer! [Here](a) is the list of current developers.
+Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
 
 ## Maintainers
 [Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
