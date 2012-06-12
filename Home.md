@@ -7,6 +7,12 @@ The goal of this package is to collect useful functions for structural equation 
 * Latent interaction and probing interaction
 * Quantifying Parsimony
 
+## Announcement
+
+### [June 05, 2012] Latest Update: semTools, Version 0.1-4
+
+This version is available on KRAN only. Add the **monteCarloMed** function to takes an expression for an indirect effect, the parameters and standard errors associated with the expression and returns a confidence interval based on a Monte Carlo test of mediation (MacKinnon, Lockwood, & Williams, 2004).
+
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
 
