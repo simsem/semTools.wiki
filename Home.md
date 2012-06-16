@@ -1,11 +1,6 @@
 # semTools: Useful tools for structural equation modeling
 
-The goal of this package is to collect useful functions for structural equation modeling in a single, easily accessible place. Everyone is invited to send functions to us and we will maintain the functions for you. Currently, this package has functions for computing additional fit indices (e.g., AGFI or AIC\*), automating multiple imputation in conjunction with lavaan, model evaluation by the modification indices and their power approach, and orthogonalization. We plan to add more functions later, such as
-
-* Multivariate normality test
-* Checking whether a specified model is identified
-* Latent interaction and probing interaction
-* Quantifying Parsimony
+The goal of this package is to collect useful functions for structural equation modeling in a single, easily accessible place. Everyone is invited to send functions to us and we will maintain the functions for you. Click [here](https://github.com/simsem/semTools/wiki/Functions) for the list of all current functionality of this package and the near future development.
 
 ## Announcement
 
