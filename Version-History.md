@@ -1,6 +1,6 @@
 ## semTools, Version 0.1-5 06/29/12
 
-This version is available on KRAN only. The **longInvariance** function is added to automatically test the measurement invariance sequence in longitudinal context, as well as similar context (e.g., dyadic data). In addition, the **runMI** function can combine multiple group results.
+This version is available on KRAN only. The **longInvariance** function is added to automatically test the measurement invariance sequence in longitudinal context, as well as similar context (e.g., dyadic data). The **splitSample** function is also added to randomly split a sample into two halves. Finally, the **runMI** function can combine multiple group results.
 
 ## semTools, Version 0.1-4 06/05/12
 
