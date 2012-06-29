@@ -4,6 +4,10 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [June 29, 2012] Latest Update: semTools, Version 0.1-5
+
+This version is available on KRAN only. The **longInvariance** function is added to automatically test the measurement invariance sequence in longitudinal context, as well as similar context (e.g., dyadic data). In addition, the **runMI** function can combine multiple group results.
+
 ### [June 05, 2012] Latest Update: semTools, Version 0.1-4
 
 This version is available on KRAN only. Add the **monteCarloMed** function to takes an expression for an indirect effect, the parameters and standard errors associated with the expression and returns a confidence interval based on a Monte Carlo test of mediation (MacKinnon, Lockwood, & Williams, 2004).
