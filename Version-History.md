@@ -1,3 +1,7 @@
+## semTools, Version 0.2-0 07/03/12
+
+This version is available in both CRAN and KRAN. The Mardia's multivariate skewness and kurtosis are available by the **mardiaSkew** and **mardiaKurtosis** functions. The power analysis using RMSEA is more comprehensive. The **plotRMSEAdist** is added to visualize the sampling distribution of RMSEA. The **findRMSEApower** is used to find a statistical power from the RMSEA sampling distribution given a sample size. The **findRMSEAsamplesize** is used to find the minimum sample size for a desired power in rejecting bad models or retaining good models using RMSEA. 
+
 ## semTools, Version 0.1-5 06/29/12
 
 This version is available on KRAN only. The **longInvariance** function is added to automatically test the measurement invariance sequence in longitudinal context, as well as similar context (e.g., dyadic data). The **splitSample** function is also added to randomly split a sample into two halves. Finally, the **runMI** function can combine multiple group results.
