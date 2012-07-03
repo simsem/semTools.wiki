@@ -1,20 +1,43 @@
 ## List of all current functionality
 
-* Data diagnosis: skewness and kurtosis
-* Calculate more fit indices: Normed Fit Index (NFI), Incremental Fit Index (IFI), Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Expected Value of Cross-Validation Index (ECVI), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), and Hannan-Quinn Information Criterion (HQC).
-* Multiple-group Measurement Invariance Test
-* Longitudinal Measurement Invariance Test. This function currently can test only one factor in different timepoints.
-* Model evaluation method provided by Satorra, Saris, & van der Weld (2009) that uses modification indices and the power of modification indices
-* Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012)
-* Orthogonalization or residual centering (Little, Bovaird, & Widaman, 2006)
-* Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010)
-* Plot the power of RMSEA
-* Multiple imputation in structural equation modeling. The current function will multiply impute missing values in the data (or users can feed the imputed data directly), run lavaan on each imputed dataset, and combine the results.
-* Randomly split samples into two different halves
+_Note: The bold words represent the function names in the package_
+
+### Data Diagnosis
+
+* Univariate skewness and excessive kurtosis -- **skew**, **kurtosis**
+* Mardia's multivariate skewness and kurtosis -- **mardiaSkew**, **mardiaKurtosis**
+
+### Model Fit Evaluation
+
+* Calculate more fit indices: Normed Fit Index (NFI), Incremental Fit Index (IFI), Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Expected Value of Cross-Validation Index (ECVI), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), and Hannan-Quinn Information Criterion (HQC) -- **moreFitIndices**
+* Model evaluation method provided by Satorra, Saris, & van der Weld (2009) that uses modification indices and the power of modification indices -- **miPowerFit**
+
+### Measurement Invariance
+
+* Multiple-group Measurement Invariance Test -- **measurementInvariance**
+* Longitudinal Measurement Invariance Test. This function currently can test only one factor in different timepoints -- **longInvariance**
+
+### Power Analysis
+
+* Find the power of rejecting bad models or retaining good models using RMSEA given sample size (MacCallum, Browne, & Suguwara, 1996) -- **findRMSEApower**
+* Plot the power of rejecting bad models or retaining good models using RMSEA given a range of sample size -- **plotRMSEApower**
+* Visualize the sampling distribution of RMSEA -- **plotRMSEAdist**
+* Find the minimum sample size given the desired power using RMSEA -- **findRMSEAsamplesize**
+
+### Missing Data Analysis
+
+* Multiple imputation in structural equation modeling. The current function will multiply impute missing values in the data (or users can feed the imputed data directly), run lavaan on each imputed dataset, and combine the results -- **runMI**
+* Pool chi-square values across multiple analysis results by Li, Meng, Raghunathan, and Rubin's (1992) method -- **miPoolChi**
+
+### Miscellaneous
+
+* Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
+* Orthogonalization or residual centering (Little, Bovaird, & Widaman, 2006) -- **orthogonalize**
+* Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010) -- **parcelAllocation**
+* Randomly split samples into two different halves -- **splitSample**
 
 ## Future improvement in a shortlist
 
-* Multivariate normality test
 * Checking whether a specified model is identified
 * Latent interaction and probing interaction
 * Quantifying Parsimony
