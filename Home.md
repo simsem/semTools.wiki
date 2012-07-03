@@ -4,13 +4,14 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [July 3, 2012] Latest Update: semTools, Version 0.2-0
+
+This version is available in both CRAN and KRAN. The Mardia's multivariate skewness and kurtosis are available by the **mardiaSkew** and **mardiaKurtosis** functions. The power analysis using RMSEA is more comprehensive. The **plotRMSEAdist** is added to visualize the sampling distribution of RMSEA. The **findRMSEApower** is used to find a statistical power from the RMSEA sampling distribution given a sample size. The **findRMSEAsamplesize** is used to find the minimum sample size for a desired power in rejecting bad models or retaining good models using RMSEA. 
+
+
 ### [June 29, 2012] Latest Update: semTools, Version 0.1-5
 
 This version is available on KRAN only. The **longInvariance** function is added to automatically test the measurement invariance sequence in longitudinal context, as well as similar context (e.g., dyadic data). The **splitSample** function is also added to randomly split a sample into two halves. Finally, the **runMI** function can combine multiple group results.
-
-### [June 05, 2012] Latest Update: semTools, Version 0.1-4
-
-This version is available on KRAN only. Add the **monteCarloMed** function to takes an expression for an indirect effect, the parameters and standard errors associated with the expression and returns a confidence interval based on a Monte Carlo test of mediation (MacKinnon, Lockwood, & Williams, 2004).
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
