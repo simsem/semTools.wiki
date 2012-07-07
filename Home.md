@@ -29,11 +29,11 @@ Scott Drotar
 ## Program
 The project is still under development. The package can be installed by copying this line into the R program:
 
-`install.packages("semTools")`
+    install.packages("semTools")
 
 If you are interested in the source code, please click the code tab. You may install the testing recently developed version from KRAN (KU R Archive Network) by copying this line into R program:
 
-`install.packages("semTools", repos="http://rweb.quant.ku.edu/kran")`
+    install.packages("semTools", repos="http://rweb.quant.ku.edu/kran")
 
 Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.edu).
 
