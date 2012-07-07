@@ -29,15 +29,22 @@ _Note: The bold words represent the function names in the package_
 * Multiple imputation in structural equation modeling. The current function will multiply impute missing values in the data (or users can feed the imputed data directly), run lavaan on each imputed dataset, and combine the results -- **runMI**
 * Pool chi-square values across multiple analysis results by Li, Meng, Raghunathan, and Rubin's (1992) method -- **miPoolChi**
 
+### Latent Interaction
+
+* Creating indicator products without centering, with mean centering (Marsh, Wen, & Hau, 2004), with double mean centering (Lin et al., 2010), or with residual centering (Little, Bovaird, & Widaman, 2006) by all possible combinations or match-paired methods (Marsh et al., 2004) -- **indProd** and **orthogonalize**
+* Probing two-way latent interaction with mean or double-mean centering -- **probe2WayMC**
+* Probing three-way latent interaction with mean or double-mean centering -- **probe3WayMC**
+* Probing two-way latent interaction with residual centering -- **probe2WayRC**
+* Probing three-way latent interaction with residual centering -- **probe3WayRC**
+* Plot the simple intercepts and slopes of latent interaction -- **plotProbe**
+
 ### Miscellaneous
 
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
-* Orthogonalization or residual centering (Little, Bovaird, & Widaman, 2006) -- **orthogonalize**
 * Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010) -- **parcelAllocation**
 * Randomly split samples into two different halves -- **splitSample**
 
 ## Future improvement in a shortlist
 
 * Checking whether a specified model is identified
-* Latent interaction and probing interaction
 * Quantifying Parsimony
