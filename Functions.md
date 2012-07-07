@@ -48,3 +48,4 @@ _Note: The bold words represent the function names in the package_
 
 * Checking whether a specified model is identified
 * Quantifying Parsimony
+* Power analysis on nested model comparison
