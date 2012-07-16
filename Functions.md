@@ -2,6 +2,10 @@
 
 _Note: The bold words represent the function names in the package_
 
+### Output Handling
+
+* Copy the attributes of the _lavaan_ object into the clipboard, which can be pasted in other programs such as Excel -- **copy**
+
 ### Data Diagnosis
 
 * Univariate skewness and excessive kurtosis -- **skew**, **kurtosis**
