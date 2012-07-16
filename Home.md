@@ -4,13 +4,13 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [July 15, 2012] Latest Update: semTools, Version 0.2-2
+
+This version is available in KRAN only. The **copy** function is created to copy the attributes of the lavaan output into a clipboard, which can be pasted into other programs such as Excel for any further editing. The attributes include parameter estimates, standard errors, fit indices, the result from the _summary_ method, and many other attributes. Please refer to the documentation of the **copy** function for further details. In addition, the parameter estimates of the indirect effect is also added in the output of the **monteCarloMed** function. 
+
 ### [July 11, 2012] Latest Update: semTools, Version 0.2-1
 
 This version is available in KRAN only. The _AGFI\*_ formula in the **moreFitIndices** function is adjusted for the multiple-group SEM (Dudgeon, 2004). The **plotRMSEAdist**, **findRMSEApower**, **findRMSEAsamplesize**, and **plotRMSEApower** are also adjusted for the multiple-group context based on the Dudgeon's (2004) guideline by adjusting the RMSEA formula provided by Steiger (1998). 
-
-### [July 6, 2012] Latest Update: semTools, Version 0.2-0
-
-This version is available in both CRAN and KRAN. The Mardia's multivariate skewness and kurtosis are available by the **mardiaSkew** and **mardiaKurtosis** functions. The power analysis using RMSEA is more comprehensive. The **plotRMSEAdist** is added to visualize the sampling distribution of RMSEA. The **findRMSEApower** is used to find a statistical power from the RMSEA sampling distribution given a sample size. The **findRMSEAsamplesize** is used to find the minimum sample size for a desired power in rejecting bad models or retaining good models using RMSEA. We also add the **indProd** function to create the two- or three-way products of indicators without centering, with mean centering, with double-mean centering, or with residual centering by either all possible combination or match-paired method. The **probe2WayMC**, **probe2WayRC**, **probe3WayMC**, and **probe3WayRC** are also added for probing two- or three-way latent interaction by mean or residual centering approach. The probing result can be plotted by the **plotProbe** function.
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
