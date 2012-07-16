@@ -1,6 +1,6 @@
 ## semTools, Version 0.2-2 07/15/12
 
-This version is available in KRAN only. The **copy** function is created to copy the attributes of the lavaan output into a clipboard, which can be pasted into other programs such as Excel for any further editing. The attributes include parameter estimates, standard errors, fit indices, the result from the _summary_ method, and many other attributes. Please refer to the documentation of the **copy** function for further details. In addition, the parameter estimates of the indirect effect is also added in the output of the **monteCarloMed** function. 
+This version is available in KRAN only. As the new function, the **copy** function is created to copy the attributes of the lavaan output into a clipboard, which can be pasted into other programs such as Excel for any further editing. The attributes include parameter estimates, standard errors, fit indices, the result from the _summary_ method, and many other attributes. By not many further adjustments, the copied result should be similar to published articles. Please refer to the documentation of the **copy** function for further details. In addition, the parameter estimates of the indirect effect is also added in the output of the **monteCarloMed** function. 
 
 ## semTools, Version 0.2-1 07/11/12
 
