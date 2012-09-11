@@ -4,7 +4,7 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
-### [July 15, 2012] Latest Update: semTools, Version 0.2-6
+### [September 11, 2012] Latest Update: semTools, Version 0.2-6
 
 This version is available in both CRAN and KRAN. The **auxiliary** function is created to automatically handle auxiliary variables. All fit indices are handled correctly when the auxiliary variable is added. The output is still a lavaan object (technically, it is a child class of the lavaan object). All methods (e.g., inspect and summary) can still be used in the provided output. The **runMI** function is also rewritten to provide the Meng & Rubin (1992) and Mplus styles for pooling the chi-square values across imputations. The Mplus one is used as a default. The **cfa.mi**, **growth.mi**, **sem.mi**, and **lavaan.mi** are also wrote for an easy use of the **runMI** function. The output is provided in the lavaan object as well. We renamed the **copy** function to **clipboard** function. We wrote the **clipboard** function for Mac and Linux platforms. However, the **clipboard** function in Mac is unstable. The xclip application is needed for Linux, which is unstable too. Alternatively, we wrote the **saveFile** function to save the lavaan output to a file. Finally, the **moreFitIndices** function currently provides the scaled fit-indices if the scaled chi-squared value is request in running lavaan (e.g., estimator = "mlr").
 
