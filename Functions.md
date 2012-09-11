@@ -4,7 +4,8 @@ _Note: The bold words represent the function names in the package_
 
 ### Output Handling
 
-* Copy the attributes of the _lavaan_ object into the clipboard, which can be pasted in other programs such as Excel -- **copy**
+* Copy the attributes of the _lavaan_ object into the clipboard, which can be pasted in other programs such as Excel -- **clipboard**
+* Save the attributes of the _lavaan_ object into a file -- **saveFile**
 
 ### Data Diagnosis
 
@@ -31,7 +32,7 @@ _Note: The bold words represent the function names in the package_
 ### Missing Data Analysis
 
 * Multiple imputation in structural equation modeling. The current function will multiply impute missing values in the data (or users can feed the imputed data directly), run lavaan on each imputed dataset, and combine the results -- **runMI**
-* Pool chi-square values across multiple analysis results by Li, Meng, Raghunathan, and Rubin's (1992) method -- **miPoolChi**
+* Automatically handle auxiliary variables in full information maximum likelihood -- **auxiliary**
 
 ### Latent Interaction
 
@@ -53,3 +54,4 @@ _Note: The bold words represent the function names in the package_
 * Checking whether a specified model is identified
 * Quantifying Parsimony
 * Power analysis on nested model comparison
+* Invariance testing for categorical indicators
