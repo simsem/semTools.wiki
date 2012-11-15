@@ -4,17 +4,13 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [November 14, 2012] Latest Update: semTools, Version 0.2-9
+
+This version is available in KRAN only. The **nullRMSEA** function is added to calculate the RMSEA of the null (baseline) model. This value will be useful for any people who use David Kenny's [guideline](http://davidakenny.net/cm/fit.htm). The null RMSEA value is also provided in the **moreFitIndices** function. Furthermore, the **reliability** function is created to compute the point estimate of coefficient omega using Raykov's (2001) formula.
+
 ### [October 15, 2012] Latest Update: semTools, Version 0.2-7
 
 This version is available in both CRAN and KRAN. This package is only the maintenance package. The names of contributors are listed in the package description and some documentations are edited.
-
-### [September 11, 2012] Latest Update: semTools, Version 0.2-6
-
-This version is available in both CRAN and KRAN. The **auxiliary** function is created to automatically handle auxiliary variables. All fit indices are handled correctly when the auxiliary variable is added. The output is still a lavaan object (technically, it is a child class of the lavaan object). All methods (e.g., inspect and summary) can still be used in the provided output. The **runMI** function is also rewritten to provide the Meng & Rubin (1992) and Mplus styles for pooling the chi-square values across imputations. The Mplus one is used as a default. The **cfa.mi**, **growth.mi**, **sem.mi**, and **lavaan.mi** are also wrote for an easy use of the **runMI** function. The output is provided in the lavaan object as well. We renamed the **copy** function to **clipboard** function. We wrote the **clipboard** function for Mac and Linux platforms. However, the **clipboard** function in Mac is unstable. The xclip application is needed for Linux, which is unstable too. Alternatively, we wrote the **saveFile** function to save the lavaan output to a file. Finally, the **moreFitIndices** function currently provides the scaled fit-indices if the scaled chi-squared value is request in running lavaan (e.g., estimator = "mlr").
-
-### [July 15, 2012] Latest Update: semTools, Version 0.2-2
-
-This version is available in KRAN only. As the new function, the **copy** function is created to copy the attributes of the lavaan output into a clipboard, which can be pasted into other programs such as Excel for any further editing. The attributes include parameter estimates, standard errors, fit indices, the result from the _summary_ method, and many other attributes. By not many further adjustments, the copied result should be similar to published articles. Please refer to the documentation of the **copy** function for further details. In addition, the parameter estimates of the indirect effect is also added in the output of the **monteCarloMed** function. 
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
