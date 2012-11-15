@@ -14,7 +14,7 @@ _Note: The bold words represent the function names in the package_
 
 ### Model Fit Evaluation
 
-* Calculate more fit indices: Normed Fit Index (NFI), Incremental Fit Index (IFI), Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Expected Value of Cross-Validation Index (ECVI), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), and Hannan-Quinn Information Criterion (HQC) -- **moreFitIndices**
+* Calculate more fit indices: Normed Fit Index (NFI), Incremental Fit Index (IFI), Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Expected Value of Cross-Validation Index (ECVI), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), Hannan-Quinn Information Criterion (HQC), and the RMSEA of the null model -- **moreFitIndices**, **nullRMSEA**
 * Model evaluation method provided by Satorra, Saris, & van der Weld (2009) that uses modification indices and the power of modification indices -- **miPowerFit**
 
 ### Measurement Invariance
@@ -45,6 +45,7 @@ _Note: The bold words represent the function names in the package_
 
 ### Miscellaneous
 
+* Coefficient omega (Raykov, 2001) -- **reliability**
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
 * Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010) -- **parcelAllocation**
 * Randomly split samples into two different halves -- **splitSample**
