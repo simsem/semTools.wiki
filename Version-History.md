@@ -1,6 +1,6 @@
 ## semTools, Version 0.2-11 12/31/12
 
-This version is available in CRAN and KRAN. The **runMI** function is fixed to report the accurate standardized solutions. The **reliabilityL2** is added to calculate the reliability of a higher-order factor.
+This version is available in CRAN and KRAN. The **runMI** function is fixed to report the accurate standardized solutions. The **reliability** function report coefficient alpha, coefficient omega using model-implied indicator variances, and coefficient omega using observed indicator variances. The **reliabilityL2** is added to calculate the reliability of a higher-order factor.
 
 ## semTools, Version 0.2-9 11/14/12
 
