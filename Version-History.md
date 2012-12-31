@@ -1,3 +1,11 @@
+## semTools, Version 0.2-11 12/31/12
+
+This version is available in CRAN and KRAN. The **runMI** function is fixed to report the accurate standardized solutions. 
+
+## semTools, Version 0.2-9 11/14/12
+
+This version is available in KRAN only. The **nullRMSEA** function is added to calculate the RMSEA of the null (baseline) model. This value will be useful for any people who use David Kenny's [guideline](http://davidakenny.net/cm/fit.htm). The null RMSEA value is also provided in the **moreFitIndices** function. Furthermore, the **reliability** function is created to compute the point estimate of coefficient omega using Raykov's (2001) formula.
+
 ## semTools, Version 0.2-9 11/14/12
 
 This version is available in KRAN only. The **nullRMSEA** function is added to calculate the RMSEA of the null (baseline) model. This value will be useful for any people who use David Kenny's [guideline](http://davidakenny.net/cm/fit.htm). The null RMSEA value is also provided in the **moreFitIndices** function. Furthermore, the **reliability** function is created to compute the point estimate of coefficient omega using Raykov's (2001) formula.
