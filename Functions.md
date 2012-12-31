@@ -45,7 +45,7 @@ _Note: The bold words represent the function names in the package_
 
 ### Miscellaneous
 
-* Coefficient omega (Raykov, 2001) -- **reliability**
+* Reliability of latent variables by coefficient alpha, coefficient omega using model-implied total variance, and coefficient omega using observed total variance (Raykov, 2001) -- **reliability**, **reliabiltyL2** (for higher-order factor)
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
 * Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010) -- **parcelAllocation**
 * Randomly split samples into two different halves -- **splitSample**
