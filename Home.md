@@ -31,7 +31,7 @@ The project is still under development. The package can be installed by copying 
 
     install.packages("semTools")
 
-If you are interested in the source code, please click the code tab. You may install the testing recently developed version from KRAN (KU R Archive Network) by copying this line into R program:
+If you are interested in the source code, please click the code tab. You may install the testing recently developed version from KRAN (KU R Archive Network) by 1) making sure you have the `lavaan` package in your personal library and 2) copying this line into R program:
 
     install.packages("semTools", repos="http://rweb.quant.ku.edu/kran")
 
