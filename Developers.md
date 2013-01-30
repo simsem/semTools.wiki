@@ -8,6 +8,8 @@ Aaron Boulton
 
 ## C
 
+Bell Clinton
+
 [Donna L. Coffman](http://methodology.psu.edu/people/dcoffman)
 
 ## D 
@@ -31,6 +33,8 @@ Terry Jorgensen
 Patrick Miller
 
 ## P
+
+Pavel Panko 
 
 [Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
 
