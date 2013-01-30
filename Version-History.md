@@ -1,4 +1,8 @@
-## semTools, Version 0.2-12 12/01/13
+## semTools, Version 0.3-0 01/29/13
+
+This version is available in KRAN. The **lisrel2lavaan** function is added to translate LISREL syntax to lavaan parameter table with an option to analyze data directly. Many useful functions are added as supplementary functions for _OpenMx_: **standardizeMx** to standardize parameters in a RAM model, **fitMeasuresMx** to find fit measures for an OpenMx output, **nullMx** to analyze null model, and **saturateMx** to analyze saturate model. The **auxiliary** function is fixed to take care all possible models with continuous indicators. The **tukeySEM** function is added to Ccalculate Tukey's WSD post-hoc test for multiple group means comparison. A minor bug are fixed in the **runMI** function. 
+
+## semTools, Version 0.2-12 01/01/13
 
 This version is available in CRAN and KRAN. The **runMI** function is fixed to report the accurate standardized solutions. The **reliability** function report coefficient alpha, coefficient omega using model-implied indicator variances, and coefficient omega using observed indicator variances. The **reliabilityL2** is added to calculate the reliability of a higher-order factor.
 
