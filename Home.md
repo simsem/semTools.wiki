@@ -22,10 +22,6 @@ Patrick Miller
 
 [Alexander Schoemann] (https://sites.google.com/site/alexandermschoemann/home)
 
-Terry Jorgensen
-
-Scott Drotar
-
 ## Program
 The project is still under development. The package can be installed by copying this line into the R program:
 
@@ -33,7 +29,9 @@ The project is still under development. The package can be installed by copying 
 
 If you are interested in the source code, please click the code tab. You may install the testing recently developed version from KRAN (KU R Archive Network) by 1) making sure you have the `lavaan` package in your personal library and 2) copying this line into R program:
 
-    install.packages("semTools", repos="http://rweb.quant.ku.edu/kran")
+    install.packages("semTools", repos="http://rweb.quant.ku.edu/kran", type="source")
+
+Some functions require the OpenMx package. This package is not available on CRAN. Please follow this [link](http://openmx.psyc.virginia.edu/) to see the download instruction.
 
 Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.edu).
 
