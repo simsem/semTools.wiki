@@ -31,7 +31,7 @@ If you are interested in the source code, please click the code tab. You may ins
 
     install.packages("semTools", repos="http://rweb.quant.ku.edu/kran", type="source")
 
-Some functions require the OpenMx package. This package is not available on CRAN. Please follow this [link](http://openmx.psyc.virginia.edu/) to see the download instruction.
+Some functions require the `OpenMx` package. This package is not available on CRAN. Please follow this [link](http://openmx.psyc.virginia.edu/) to see the download instruction.
 
 Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.edu).
 
