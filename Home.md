@@ -12,10 +12,6 @@ This version is available in KRAN. The **lisrel2lavaan** function is added to tr
 
 This version is available in CRAN and KRAN. The **runMI** function is fixed to report the accurate standardized solutions. The **reliability** function report coefficient alpha, coefficient omega using model-implied indicator variances, and coefficient omega using observed indicator variances. The **reliabilityL2** is added to calculate the reliability of a higher-order factor.
 
-### [November 14, 2012] Latest Update: semTools, Version 0.2-9
-
-This version is available in KRAN only. The **nullRMSEA** function is added to calculate the RMSEA of the null (baseline) model. This value will be useful for any people who use David Kenny's [guideline](http://davidakenny.net/cm/fit.htm). The null RMSEA value is also provided in the **moreFitIndices** function. Furthermore, the **reliability** function is created to compute the point estimate of coefficient omega using Raykov's (2001) formula.
-
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
 
