@@ -65,6 +65,7 @@ _Note: The bold words represent the function names in the package_
 * Randomly split samples into two different halves -- **splitSample**
 * Find model-implied means and covariances among factors -- **impliedFactorStat**
 * Estimate standardized factor loadings given a coefficient alpha when factor loadings are equally constrained (tau-equivalence) -- **loadingFromAlpha**
+* Calculate Tukey's WSD post-hoc test for multiple group means comparison -- **tukeySEM**
 
 ## Future improvement in a shortlist
 
