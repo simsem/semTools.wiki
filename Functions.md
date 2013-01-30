@@ -2,6 +2,10 @@
 
 _Note: The bold words represent the function names in the package_
 
+### Script Translator
+
+* Translate LISREL syntax to lavaan parameter table with an option to analyze data directly -- **lisrel2lavaan**
+
 ### Output Handling
 
 * Copy the attributes of the _lavaan_ object into the clipboard, which can be pasted in other programs such as Excel -- **clipboard**
@@ -14,7 +18,10 @@ _Note: The bold words represent the function names in the package_
 
 ### Model Fit Evaluation
 
-* Calculate more fit indices: Normed Fit Index (NFI), Incremental Fit Index (IFI), Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Expected Value of Cross-Validation Index (ECVI), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), Hannan-Quinn Information Criterion (HQC), and the RMSEA of the null model -- **moreFitIndices**, **nullRMSEA**
+* Calculate fit measures for an Mx model result -- **fitMeasuresMx**
+* Calculate a null model given a data set using OpenMx -- **nullMx**
+* Calculate a saturate model given a data set using OpenMx -- **saturateMx**
+* Calculate more fit indices: Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), Hannan-Quinn Information Criterion (HQC), and the RMSEA of the null model -- **moreFitIndices**, **nullRMSEA**
 * Model evaluation method provided by Satorra, Saris, & van der Weld (2009) that uses modification indices and the power of modification indices -- **miPowerFit**
 
 ### Measurement Invariance
@@ -28,6 +35,12 @@ _Note: The bold words represent the function names in the package_
 * Plot the power of rejecting bad models or retaining good models using RMSEA given a range of sample size -- **plotRMSEApower**
 * Visualize the sampling distribution of RMSEA -- **plotRMSEAdist**
 * Find the minimum sample size given the desired power using RMSEA -- **findRMSEAsamplesize**
+
+### Power Analysis for Nested Model Comparison
+
+* Find the power of rejecting a pair of different models or retaining a pair of models similar models using a pair of RMSEA values given sample size (MacCallum, Browne, & Cai, 2006) -- **findRMSEApowernested**
+* Plot the power of rejecting a pair of different models or retaining a pair of models similar models using a pair of RMSEA values given a range of sample size -- **plotRMSEApowernested**
+* Find the minimum sample size given the desired power using a pair of RMSEA -- **findRMSEAsamplesizenested**
 
 ### Missing Data Analysis
 
@@ -45,14 +58,16 @@ _Note: The bold words represent the function names in the package_
 
 ### Miscellaneous
 
+* Standardize an OpenMx result given the RAM objective is used -- **standardizeMx**
 * Reliability of latent variables by coefficient alpha, coefficient omega using model-implied total variance, and coefficient omega using observed total variance (Raykov, 2001) -- **reliability**, **reliabiltyL2** (for higher-order factor)
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
 * Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010) -- **parcelAllocation**
 * Randomly split samples into two different halves -- **splitSample**
+* Find model-implied means and covariances among factors -- **impliedFactorStat**
+* Estimate standardized factor loadings given a coefficient alpha when factor loadings are equally constrained (tau-equivalence) -- **loadingFromAlpha**
 
 ## Future improvement in a shortlist
 
 * Checking whether a specified model is identified
 * Quantifying Parsimony
-* Power analysis on nested model comparison
 * Invariance testing for categorical indicators
