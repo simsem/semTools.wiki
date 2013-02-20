@@ -1,4 +1,4 @@
-### semTools, Version 0.3-0 02/15/13
+## semTools, Version 0.3-0 02/15/13
 
 This version is available in KRAN only. The problem in the **lisrel2lavaan** function has been fixed. 
 
