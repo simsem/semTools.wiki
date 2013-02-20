@@ -4,6 +4,10 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [February 15, 2013] Latest Update: semTools, Version 0.3-1
+
+This version is available in KRAN only. The problem in the **lisrel2lavaan** function has been fixed. 
+
 ### [February 11, 2013] Bugs report: semTools, Version 0.3-0
 
 We have found a major bug in the **lisrel2lavaan** function. Potential users please wait until we have fixed the issues.
