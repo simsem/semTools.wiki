@@ -4,21 +4,13 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [March 17, 2013] Latest Update: semTools, Version 0.3-2
+
+This version is available in CRAN and KRAN. The **wald** function is added to conduct multivariate Wald test for any linear combinations of parameters. This function is equivalent to MODEL TEST feature in Mplus. 
+
 ### [February 15, 2013] Latest Update: semTools, Version 0.3-1
 
 This version is available in KRAN only. The problem in the **lisrel2lavaan** function has been fixed. 
-
-### [February 11, 2013] Bugs report: semTools, Version 0.3-0
-
-We have found a major bug in the **lisrel2lavaan** function. Potential users please wait until we have fixed the issues.
-
-### [February 10, 2013] Latest Update: semTools, Version 0.3-0
-
-This version is available in CRAN and KRAN. The **lisrel2lavaan** function is added to translate LISREL syntax to lavaan parameter table with an option to analyze data directly. Many useful functions are added as supplementary functions for _OpenMx_: **standardizeMx** to standardize parameters in a RAM model, **fitMeasuresMx** to find fit measures for an OpenMx output, **nullMx** to analyze null model, and **saturateMx** to analyze saturate model. The **auxiliary** function is fixed to take care all possible models with continuous indicators, is designed to handle the script directly (instead of taking the lavaan output), and is designed to forcefully change the missing option as "fiml". The **tukeySEM** function is added to Ccalculate Tukey's WSD post-hoc test for multiple group means comparison. The **runMI** function is fixed to appropriately handle the models with categorical variables and with scaled chi-square values. The **runMI** function is also fixed to provide the standard errors of standardized solutions for the lavaan 0.5-12 or higher. The **fmi** function is added to calculate fraction missings of means and variances of data with missing values.
-
-### [January 1, 2013] Latest Update: semTools, Version 0.2-12
-
-This version is available in CRAN and KRAN. The **runMI** function is fixed to report the accurate standardized solutions. The **reliability** function report coefficient alpha, coefficient omega using model-implied indicator variances, and coefficient omega using observed indicator variances. The **reliabilityL2** is added to calculate the reliability of a higher-order factor.
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
