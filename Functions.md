@@ -59,6 +59,7 @@ _Note: The bold words represent the function names in the package_
 
 ### Miscellaneous
 
+* Multivariate Wald statistics for one or more linear combinations of model parameters -- **wald**
 * Standardize an OpenMx result given the RAM objective is used -- **standardizeMx**
 * Reliability of latent variables by coefficient alpha, coefficient omega using model-implied total variance, and coefficient omega using observed total variance (Raykov, 2001) -- **reliability**, **reliabiltyL2** (for higher-order factor)
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
