@@ -1,3 +1,7 @@
+## semTools, Version 0.3-3 05/01/13
+
+This version is available in KRAN only. The **imposeStart** function is added to use parameter estimates of an analysis result as starting values of additional analysis. For example, the parameter estimates from a CFA model can be used as starting values for a multitrait-multimethod model. The bug of the **parcelAllocation** function is also fixed.  
+
 ## semTools, Version 0.3-2 03/17/13
 
 This version is available in CRAN and KRAN. The **wald** function is added to conduct multivariate Wald test for any linear combinations of parameters. This function is equivalent to MODEL TEST feature in Mplus. 
