@@ -4,13 +4,13 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [May 1, 2013] Latest Update: semTools, Version 0.3-3
+
+This version is available in KRAN only. The **imposeStart** function is added to use parameter estimates of an analysis result as starting values of additional analysis. For example, the parameter estimates from a CFA model can be used as starting values for a multitrait-multimethod model. The bug of the **parcelAllocation** function is also fixed.
+
 ### [March 17, 2013] Latest Update: semTools, Version 0.3-2
 
 This version is available in CRAN and KRAN. The **wald** function is added to conduct multivariate Wald test for any linear combinations of parameters. This function is equivalent to MODEL TEST feature in Mplus. 
-
-### [February 15, 2013] Latest Update: semTools, Version 0.3-1
-
-This version is available in KRAN only. The problem in the **lisrel2lavaan** function has been fixed. 
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
