@@ -10,7 +10,7 @@ _Note: The bold words represent the function names in the package_
 
 * Copy the attributes of the _lavaan_ object into the clipboard, which can be pasted in other programs such as Excel -- **clipboard**
 * Save the attributes of the _lavaan_ object into a file -- **saveFile**
-* Compare fit measures across multiple nested or nonnested models -- **compareFit**
+* Compare fit measures across multiple nested or nonnested lavaan outputs -- **compareFit**
 
 ### Data Diagnosis
 
