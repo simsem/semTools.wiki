@@ -58,6 +58,11 @@ _Note: The bold words represent the function names in the package_
 * Probing three-way latent interaction with residual centering -- **probe3WayRC**
 * Plot the simple intercepts and slopes of latent interaction -- **plotProbe**
 
+### Exploratory Factor Analysis (EFA)
+
+* Fitting an unrotated EFA model -- **efaUnrotate**
+* Orthogonal or oblique rotating the standardized loadings obtained from the unrotated solution -- **orthRotate**, **oblqRotate**, and **funRotate** 
+
 ### Miscellaneous
 
 * Use parameter estimates from a lavaan output as starting values of another analysis model -- **imposeStart**
