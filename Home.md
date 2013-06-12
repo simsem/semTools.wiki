@@ -4,13 +4,13 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [June 10, 2013] Latest Update: semTools, Version 0.4-1
+
+This version is available in KRAN. This version fixes the problem of the **auxiliary** function that cannot account for nonlinear constraints or defined parameters. The **efaUnrotate** function has the argument to add a list of auxiliary variables to account for missing data. The default of the **runMI** is to not combine chi-square values if saturate models are specified.  
+
 ### [May 3, 2013] Latest Update: semTools, Version 0.4-0
 
 This version is available in CRAN and KRAN. This version adds the methods to implement exploratory factor analysis (EFA) by the lavaan package. The **efaUnrotate** function is used to fit an unrotated EFA model. Then, the **orthRotate**, **oblqRotate**, or **funRotate** functions can be used to rotate the standardized loadings from the unrotated solution. Fitting EFA model by the lavaan package allows users to use functionality of the lavaan package, such as scaled chi-square values, diagonal weighted least square for categorical indicators, or full information maximum likelihood. The **imposeStart** function is added to use parameter estimates of an analysis result as starting values of additional analysis. For example, the parameter estimates from a CFA model can be used as starting values for a multitrait-multimethod model. The **compareFit** function is also added to build a template for comparing multiple nested and nonnested models in a nice table format. The table can be exported to a file (via the **saveFile** function) or a clipboard (via the **clipboard** function). The bug of the **parcelAllocation**  and **moreFitIndices** functions are also fixed.    
-
-### [March 17, 2013] Latest Update: semTools, Version 0.3-2
-
-This version is available in CRAN and KRAN. The **wald** function is added to conduct multivariate Wald test for any linear combinations of parameters. This function is equivalent to MODEL TEST feature in Mplus. 
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
