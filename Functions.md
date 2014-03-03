@@ -48,6 +48,7 @@ _Note: The bold words represent the function names in the package_
 * Multiple imputation in structural equation modeling. The current function will multiply impute missing values in the data (or users can feed the imputed data directly), run lavaan on each imputed dataset, and combine the results -- **runMI**
 * Find fractions of missing for means and variances from a data set -- **fmi**
 * Automatically handle auxiliary variables in full information maximum likelihood -- **auxiliary**
+* Bollen-Stine bootstrap with the existence of missing observations -- **bsBootMiss**
 
 ### Latent Interaction
 
@@ -75,6 +76,8 @@ _Note: The bold words represent the function names in the package_
 * Find model-implied means and covariances among factors -- **impliedFactorStat**
 * Estimate standardized factor loadings given a coefficient alpha when factor loadings are equally constrained (tau-equivalence) -- **loadingFromAlpha**
 * Calculate Tukey's WSD post-hoc test for multiple group means comparison -- **tukeySEM**
+* Generate data based on the Kaiser-Dickman (1962) algorithm -- **kd**
+* Test whether models are equivalent or nested -- **net**
 
 ## Future improvement in a shortlist
 
