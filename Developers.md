@@ -30,6 +30,8 @@ Terry Jorgensen
 
 ## M
 
+[Ed Merkle](http://faculty.missouri.edu/~merklee/)
+
 Patrick Miller
 
 ## P
