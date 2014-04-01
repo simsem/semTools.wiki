@@ -4,9 +4,9 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
-### [March 2, 2014] Latest Update: semTools, Version 0.4-3
+### [March 31, 2014] Latest Update: semTools, Version 0.4-3
 
-This version is available in CRAN and KRAN. Contributed by Ed Merkle, the **kd** function is added to implement the Kaiser-Dickman (1962) algorithm for data generation. Contributed by Terry Jorgensen, the **bsBootMiss** function is added to implement the Bollen-Stine bootstrap with missing observations by the method proposed by Savalei and Yuan (2009). He also provided the **net** function to compare models whether they are equivalent or nested. This method is provided by Bentler and Satorra (2010). This version also fixes the problem of the **auxiliary** function that the output cannot be run by the **parameterEstimates** function. The **runMI** function provides an appropriate error when the number of convergent results across imputed data sets is not over 1.  
+This version is available in KRAN. This version is required if users use lavaan 0.5-16. Contributed by Ed Merkle, the **kd** function is added to implement the Kaiser-Dickman (1962) algorithm for data generation. Contributed by Terry Jorgensen, the **bsBootMiss** function is added to implement the Bollen-Stine bootstrap with missing observations by the method proposed by Savalei and Yuan (2009). He also provided the **net** function to compare models whether they are equivalent or nested. This method is provided by Bentler and Satorra (2010). This version also fixes the problem of the **auxiliary** function that the output cannot be run by the **parameterEstimates** function. The **runMI** function provides an appropriate error when the number of convergent results across imputed data sets is not over 1.  
 
 ### [June 10, 2013] Latest Update: semTools, Version 0.4-1
 
