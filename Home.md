@@ -44,6 +44,7 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 * [The semTools R documentaion](https://github.com/simsem/semTools/raw/master/semTools.Rcheck/semTools-manual.pdf)
 * [List of Functions in semTools](https://github.com/simsem/semTools/wiki/Functions)
 * [Note for Measurement Invariance Functions in semTools](https://github.com/simsem/semTools/wiki/Partial-Measurement-Invariance)
+
 ## Version History
 
 * [Version History](https://github.com/simsem/semTools/wiki/Version-History)
