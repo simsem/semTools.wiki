@@ -18,6 +18,8 @@ I will use the `HolzingerSwineford1939` data to show partial invariance across s
 
     models2 <- measurementInvariance(HW.model, data=HolzingerSwineford1939, group="school", std.lv = TRUE)
 
+![Measurement Invariance Result](https://github.com/simsem/semTools/blob/master/SupportingDocs/partialInvariance/measurementInvariance.png)
+
 The results indicate that metric invariance can be established because the chi-square test was not significant and the change in CFA is only .002. However, scalar invariance cannot be established. The chi-square test was significant and the change in CFI was .038. Thus, the partial scalar invariance is searched in this example.
 
 Note that `std.lv = TRUE` is used because the fixed-factor method for scale identification is used. The results of the `measurementInvariance` function is saved to the object called `models2` because we will use this object in the next function.
