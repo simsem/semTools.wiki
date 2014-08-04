@@ -4,17 +4,13 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [August 4, 2014] Latest Update: semTools, Version 0.4-5
+
+This version is available in KRAN. The **measurementInvarianceCat** function is available for automatically implementing measurement invariance for categorical indicators. The **partialInvariance** and **partialInvarianceCat** functions are also available to easily find partial invariance models. See [here](https://github.com/simsem/semTools/wiki/Partial-Measurement-Invariance) for the detailed explanation of how these functions work. The **singleParamTest** function is added to run a post-hoc analysis after nested model comparison to find the constraint (with 1 df) that makes nested models different. The **SSpower** function is added to implement the power analysis using Satorra and Bentler's (1985) method. The averaged variance extracted (AVE) is available in the **reliability** function. Note that this version of semTools is not available on CRAN because we are using hidden functions in lavaan. When this issue is fixed, we will update it on CRAN.
+
 ### [March 31, 2014] Latest Update: semTools, Version 0.4-3
 
 This version is available in KRAN. This version is required if users use lavaan 0.5-16. Contributed by Ed Merkle, the **kd** function is added to implement the Kaiser-Dickman (1962) algorithm for data generation. Contributed by Terry Jorgensen, the **bsBootMiss** function is added to implement the Bollen-Stine bootstrap with missing observations by the method proposed by Savalei and Yuan (2009). He also provided the **net** function to compare models whether they are equivalent or nested. This method is provided by Bentler and Satorra (2010). This version also fixes the problem of the **auxiliary** function that the output cannot be run by the **parameterEstimates** function. The **runMI** function provides an appropriate error when the number of convergent results across imputed data sets is not over 1.  
-
-### [June 10, 2013] Latest Update: semTools, Version 0.4-1
-
-This version is available in KRAN. This version fixes the problem of the **auxiliary** function that cannot account for nonlinear constraints or defined parameters. The **efaUnrotate** function has the argument to add a list of auxiliary variables to account for missing data. The default of the **runMI** is to not combine chi-square values if saturate models are specified.  
-
-### [May 3, 2013] Latest Update: semTools, Version 0.4-0
-
-This version is available in CRAN and KRAN. This version adds the methods to implement exploratory factor analysis (EFA) by the lavaan package. The **efaUnrotate** function is used to fit an unrotated EFA model. Then, the **orthRotate**, **oblqRotate**, or **funRotate** functions can be used to rotate the standardized loadings from the unrotated solution. Fitting EFA model by the lavaan package allows users to use functionality of the lavaan package, such as scaled chi-square values, diagonal weighted least square for categorical indicators, or full information maximum likelihood. The **imposeStart** function is added to use parameter estimates of an analysis result as starting values of additional analysis. For example, the parameter estimates from a CFA model can be used as starting values for a multitrait-multimethod model. The **compareFit** function is also added to build a template for comparing multiple nested and nonnested models in a nice table format. The table can be exported to a file (via the **saveFile** function) or a clipboard (via the **clipboard** function). The bug of the **parcelAllocation**  and **moreFitIndices** functions are also fixed.    
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
