@@ -24,10 +24,12 @@ _Note: The bold words represent the function names in the package_
 * Calculate a saturate model given a data set using OpenMx -- **saturateMx**
 * Calculate more fit indices: Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), Hannan-Quinn Information Criterion (HQC), and the RMSEA of the null model -- **moreFitIndices**, **nullRMSEA**
 * Model evaluation method provided by Satorra, Saris, & van der Weld (2009) that uses modification indices and the power of modification indices -- **miPowerFit**
+* Test each constraint that defines the differences between nested models -- **singleParamTest**
 
 ### Measurement Invariance
 
-* Multiple-group Measurement Invariance Test -- **measurementInvariance**
+* Multiple-group measurement invariance Test -- **measurementInvariance**, **measurementInvarianceCat** (for categorical indicators)
+* Partial invariance test across multiple groups -- **partialInvariance**, **partialInvarianceCat** (for categorical indicators)
 * Longitudinal Measurement Invariance Test. This function currently can test only one factor in different timepoints -- **longInvariance**
 
 ### Power Analysis
@@ -36,6 +38,7 @@ _Note: The bold words represent the function names in the package_
 * Plot the power of rejecting bad models or retaining good models using RMSEA given a range of sample size -- **plotRMSEApower**
 * Visualize the sampling distribution of RMSEA -- **plotRMSEAdist**
 * Find the minimum sample size given the desired power using RMSEA -- **findRMSEAsamplesize**
+* Power analysis for each parameter using Satorra and Bentler's (1985) method -- **SSpower**
 
 ### Power Analysis for Nested Model Comparison
 
@@ -69,7 +72,7 @@ _Note: The bold words represent the function names in the package_
 * Use parameter estimates from a lavaan output as starting values of another analysis model -- **imposeStart**
 * Multivariate Wald statistics for one or more linear combinations of model parameters -- **wald**
 * Standardize an OpenMx result given the RAM objective is used -- **standardizeMx**
-* Reliability of latent variables by coefficient alpha, coefficient omega using model-implied total variance, and coefficient omega using observed total variance (Raykov, 2001) -- **reliability**, **reliabiltyL2** (for higher-order factor)
+* Reliability of latent variables by coefficient alpha, coefficient omega using model-implied total variance, coefficient omega using observed total variance (Raykov, 2001), averaged total variance extracted -- **reliability**, **reliabiltyL2** (for higher-order factor)
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
 * Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010) -- **parcelAllocation**
 * Randomly split samples into two different halves -- **splitSample**
