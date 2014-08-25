@@ -77,7 +77,6 @@ _Note: The bold words represent the function names in the package_
 * Use parameter estimates from a lavaan output as starting values of another analysis model -- **imposeStart**
 * Multivariate Wald statistics for one or more linear combinations of model parameters -- **wald**
 * Standardize an OpenMx result given the RAM objective is used -- **standardizeMx**
-* Reliability of latent variables by coefficient alpha, coefficient omega using model-implied total variance, coefficient omega using observed total variance (Raykov, 2001), averaged total variance extracted -- **reliability**, **reliabiltyL2** (for higher-order factor)
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
 * Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010) -- **parcelAllocation**
 * Randomly split samples into two different halves -- **splitSample**
