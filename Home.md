@@ -16,7 +16,7 @@ This version is available in KRAN. This version is required if users use lavaan 
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
 
 ## Maintainers
-[Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
+[Sunthud Pornprasertmanit](http://www.myweb.ttu.edu/spornpra/)
 
 Patrick Miller
 
