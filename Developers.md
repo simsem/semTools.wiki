@@ -8,6 +8,8 @@ Aaron Boulton
 
 ## C
 
+Steven Chesnut
+
 Bell Clinton
 
 [Donna L. Coffman](http://methodology.psu.edu/people/dcoffman)
