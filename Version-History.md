@@ -1,3 +1,14 @@
+## semTools, Version 0.4-6 10/02/14
+
+This version is available in CRAN and KRAN. Many new features were introduced in this version.
+
+* The **quark** function is designed to implement the principal component method to reduce the number of auxiliary variables in missing data handling. 
+* Effect size measures for partial invariance are added in the **partialInvariance** and **partialInvarianceCat** functions. The details of effect size measures can be found by typing `vignette("partialInvariance")`
+* **reliability** can find the reliability for categorical indicators using Green and Yang's (2009) method.
+* The **maximalRelia** function is designed to find maximal reliability of a composite score.
+* The **mvrnonnorm** function is designed to have similar feature to the **mvrnorm** function in MASS package but creates nonnormal distribution. This is simply a short cut to the **simulateData** in lavaan package when users have population means and covariance in a matrix format.
+* Bug fixes for **auxiliary** and **NET**.
+
 ## semTools, Version 0.4-5 08/04/14
 
 This version is available in KRAN. The **measurementInvarianceCat** function is available for automatically implementing measurement invariance for categorical indicators. The **partialInvariance** and **partialInvarianceCat** functions are also available to easily find partial invariance models. Click [here](https://github.com/simsem/semTools/wiki/Partial-Measurement-Invariance) for the detailed explanation of how these functions work. The **singleParamTest** function is added to run a post-hoc analysis after nested model comparison to find the constraint (with 1 df) that makes nested models different. The **SSpower** function is added to implement the power analysis using Satorra and Bentler's (1985) method. The averaged variance extracted (AVE) is available in the **reliability** function. The fixed factor method of scale identification is available in the **measurementInvariance** function by specifying **std.lv=TRUE**. Note that this version of semTools is not available on CRAN because we are using hidden functions in lavaan. When this issue is fixed, we will update it on CRAN.
