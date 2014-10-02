@@ -4,13 +4,20 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [October 2, 2014] Latest Update: semTools, Version 0.4-6
+
+This version is available in CRAN and KRAN. Many new features were introduced in this version.
+
+* The **quark** function is designed to implement the principal component method to reduce the number of auxiliary variables in missing data handling. 
+* Effect size measures for partial invariance are added in the **partialInvariance** and **partialInvarianceCat** functions. The details of effect size measures can be found by typing `vignette("partialInvariance")`
+* **reliability** can find the reliability for categorical indicators using Green and Yang's (2009) method.
+* The **maximalRelia** function is designed to find maximal reliability of a composite score.
+* The **mvrnonnorm** function is designed to have similar feature to the **mvrnorm** function in MASS package but creates nonnormal distribution. This is simply a short cut to the **simulateData** in lavaan package when users have population means and covariance in a matrix format.
+* Bug fixes for **auxiliary** and **NET**.
+
 ### [August 4, 2014] Latest Update: semTools, Version 0.4-5
 
 This version is available in KRAN. The **measurementInvarianceCat** function is available for automatically implementing measurement invariance for categorical indicators. The **partialInvariance** and **partialInvarianceCat** functions are also available to easily find partial invariance models. Click [here](https://github.com/simsem/semTools/wiki/Partial-Measurement-Invariance) for the detailed explanation of how these functions work. The **singleParamTest** function is added to run a post-hoc analysis after nested model comparison to find the constraint (with 1 df) that makes nested models different. The **SSpower** function is added to implement the power analysis using Satorra and Bentler's (1985) method. The averaged variance extracted (AVE) is available in the **reliability** function. The fixed factor method of scale identification is available in the **measurementInvariance** function by specifying **std.lv=TRUE**. Note that this version of semTools is not available on CRAN because we are using hidden functions in lavaan. When this issue is fixed, we will update it on CRAN.
-
-### [March 31, 2014] Latest Update: semTools, Version 0.4-3
-
-This version is available in KRAN. This version is required if users use lavaan 0.5-16. Contributed by Ed Merkle, the **kd** function is added to implement the Kaiser-Dickman (1962) algorithm for data generation. Contributed by Terry Jorgensen, the **bsBootMiss** function is added to implement the Bollen-Stine bootstrap with missing observations by the method proposed by Savalei and Yuan (2009). He also provided the **net** function to compare models whether they are equivalent or nested. This method is provided by Bentler and Satorra (2010). This version also fixes the problem of the **auxiliary** function that the output cannot be run by the **parameterEstimates** function. The **runMI** function provides an appropriate error when the number of convergent results across imputed data sets is not over 1.  
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
