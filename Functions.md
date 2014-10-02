@@ -52,6 +52,7 @@ _Note: The bold words represent the function names in the package_
 * Find fractions of missing for means and variances from a data set -- **fmi**
 * Automatically handle auxiliary variables in full information maximum likelihood -- **auxiliary**
 * Bollen-Stine bootstrap with the existence of missing observations -- **bsBootMiss**
+* Principal component method to reduce the number of auxiliary variables -- **quark**
 
 ### Latent Interaction
 
@@ -84,6 +85,7 @@ _Note: The bold words represent the function names in the package_
 * Estimate standardized factor loadings given a coefficient alpha when factor loadings are equally constrained (tau-equivalence) -- **loadingFromAlpha**
 * Calculate Tukey's WSD post-hoc test for multiple group means comparison -- **tukeySEM**
 * Generate data based on the Kaiser-Dickman (1962) algorithm -- **kd**
+* Convenience function to generate nonnormal data using Vale and Maurelli (1983) method -- **mvrnonnorm**
 * Test whether models are equivalent or nested -- **net**
 
 ## Future improvement in a shortlist
