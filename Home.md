@@ -42,6 +42,12 @@ Some functions require the `OpenMx` package. This package is not available on CR
 
 Please report any bugs or give me any suggestions by [email](mailto:sunthud.pornprasertmanit@ttu.edu).
 
+## Citations
+
+We think that the development of the package is a collaborative work. The maintainers cannot take the credits of others' contributions. If it is possible to cite a paper working on the development of the function, please cite it. Otherwise, please use the following citation:
+
+semTools Contributors (2014). _semTools: Useful tools for structural equation modeling._ R package version 0.4-6. Retrived from http://cran.r-project.org/web/packages/semTools/index.html
+
 ## Materials
 
 * [List of Functions in semTools](https://github.com/simsem/semTools/wiki/Functions)
