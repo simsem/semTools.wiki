@@ -1,3 +1,7 @@
+## semTools, Version 0.4-7 12/03/14
+
+This version is available in KRAN. The OpenMx features were updated to be compatible with version 2.0. We do not guarantee the backward compatibility so some codes in the older version may not work. We also fix the bug in **runMI** when categorical indicators and exogenous covariates were used simultaneously. 
+
 ## semTools, Version 0.4-6 10/02/14
 
 This version is available in CRAN and KRAN. Many new features were introduced in this version.
