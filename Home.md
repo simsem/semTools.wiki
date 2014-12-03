@@ -4,6 +4,10 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [December 3, 2014] Latest Update: semTools, Version 0.4-7
+
+This version is available in KRAN. The OpenMx features were updated to be compatible with version 2.0. We do not guarantee the backward compatibility so some codes in the older version may not work. We also fix the bug in **runMI** when categorical indicators and exogenous covariates were used simultaneously. 
+
 ### [October 2, 2014] Latest Update: semTools, Version 0.4-6
 
 This version is available in CRAN and KRAN. Many new features were introduced in this version.
@@ -14,10 +18,6 @@ This version is available in CRAN and KRAN. Many new features were introduced in
 * The **maximalRelia** function is designed to find maximal reliability of a composite score.
 * The **mvrnonnorm** function is designed to have similar feature to the **mvrnorm** function in MASS package but creates nonnormal distribution. This is simply a short cut to the **simulateData** in lavaan package when users have population means and covariance in a matrix format.
 * Bug fixes for **auxiliary** and **NET**.
-
-### [August 4, 2014] Latest Update: semTools, Version 0.4-5
-
-This version is available in KRAN. The **measurementInvarianceCat** function is available for automatically implementing measurement invariance for categorical indicators. The **partialInvariance** and **partialInvarianceCat** functions are also available to easily find partial invariance models. Click [here](https://github.com/simsem/semTools/wiki/Partial-Measurement-Invariance) for the detailed explanation of how these functions work. The **singleParamTest** function is added to run a post-hoc analysis after nested model comparison to find the constraint (with 1 df) that makes nested models different. The **SSpower** function is added to implement the power analysis using Satorra and Bentler's (1985) method. The averaged variance extracted (AVE) is available in the **reliability** function. The fixed factor method of scale identification is available in the **measurementInvariance** function by specifying **std.lv=TRUE**. Note that this version of semTools is not available on CRAN because we are using hidden functions in lavaan. When this issue is fixed, we will update it on CRAN.
 
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
