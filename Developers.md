@@ -6,6 +6,8 @@ Ruben Arslan
 
 Aaron Boulton
 
+[Jarrett Byrnes](https://www.umb.edu/academics/csm/faculty_staff/jarrett_byrnes)
+
 ## C
 
 Steven Chesnut
