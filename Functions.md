@@ -31,6 +31,7 @@ _Note: The bold words represent the function names in the package_
 * Multiple-group measurement invariance Test -- **measurementInvariance**, **measurementInvarianceCat** (for categorical indicators)
 * Partial invariance test across multiple groups -- **partialInvariance**, **partialInvarianceCat** (for categorical indicators)
 * Longitudinal Measurement Invariance Test. This function currently can test only one factor in different timepoints -- **longInvariance**
+* Find the null hypothesis distribution of fit indices in measurement invariance across groups using the permutation method -- **permuteMeasEq**
 
 ### Power Analysis
 
@@ -87,6 +88,7 @@ _Note: The bold words represent the function names in the package_
 * Generate data based on the Kaiser-Dickman (1962) algorithm -- **kd**
 * Convenience function to generate nonnormal data using Vale and Maurelli (1983) method -- **mvrnonnorm**
 * Test whether models are equivalent or nested -- **net**
+* Correct standard errors in the presence of spatial autocorrelation using Moran's I -- **spatialCorrect**
 
 ## Future improvement in a shortlist
 
