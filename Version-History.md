@@ -1,3 +1,7 @@
+## semTools, Version 0.4-9 06/29/15
+
+This version is available in CRAN. The lavaan package changes how it handles equality constraints. This version changes some functions in order to make it compatible with lavaan version 0.5-18 or higher. Furthermore, **permuteMeasEq** function is introduced to find the null hypothesis distribution of fit indices in measurement invariance across groups using the permutation method. Thanks to Terry Jorgensen for this contribution. **spatialCorrect** function is also introduced to correct standard errors in the presence of spatial autocorrelation using Moran's I. Thanks to Jarrett Byrnes for this contribution.  
+
 ## semTools, Version 0.4-7 12/03/14
 
 This version is available in KRAN. The OpenMx features were updated to be compatible with version 2.0. We do not guarantee the backward compatibility so some codes in the older version may not work. We also fix the bug in **runMI** when categorical indicators and exogenous covariates were used simultaneously. 
