@@ -74,13 +74,15 @@ _Note: The bold words represent the function names in the package_
 * Reliability of unweighted summed score for each latent variable using coefficient alpha, coefficient omega (Raykov, 2001), hierarchical omega (McDonald, 1999), averaged total variance extracted. Items could be continuous or categorical (Green & Yang, 2009) -- **reliability**, **reliabiltyL2** (for higher-order factor)
 * Maximal reliability, which is the reliability of weighted summed scores such that the weights provide the maximum value of reliability (Li, 1997) -- **maximalRelia**
 
+### Parcelling
+
 ### Miscellaneous
 
 * Use parameter estimates from a lavaan output as starting values of another analysis model -- **imposeStart**
 * Multivariate Wald statistics for one or more linear combinations of model parameters -- **wald**
 * Standardize an OpenMx result given the RAM objective is used -- **standardizeMx**
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
-* Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010) -- **parcelAllocation**
+* Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010; Sterba & Rights, 2016) -- **parcelAllocation**, **PAVranking**
 * Randomly split samples into two different halves -- **splitSample**
 * Find model-implied means and covariances among factors -- **impliedFactorStat**
 * Estimate standardized factor loadings given a coefficient alpha when factor loadings are equally constrained (tau-equivalence) -- **loadingFromAlpha**
