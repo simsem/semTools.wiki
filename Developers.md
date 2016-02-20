@@ -54,6 +54,8 @@ Corbin Quick
 
 [Mijke Rhemtulla] (http://www2.psych.ubc.ca/~mijke/)
 
+Jason D. Rights
+
 [Alexander Robitzsch] (https://sites.google.com/site/alexanderrobitzsch/) 
 
 [Yves Rosseel](http://lavaan.ugent.be/)
