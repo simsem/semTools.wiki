@@ -42,7 +42,7 @@ Patrick Miller
 
 Pavel Panko 
 
-[Sunthud Pornprasertmanit](http://www.myweb.ttu.edu/spornpra/)
+[Sunthud Pornprasertmanit](http://www.sunthud.com/)
 
 [Kristopher J. Preacher](http://quantpsy.org/)
 
