@@ -1,4 +1,4 @@
-## semTools, Version 0.4-11 02/29/15
+## semTools, Version 0.4-11 02/29/16
 
 This version is available in CRAN. The lavaan package changes its internal structure. This version changes some functions in order to make it compatible with lavaan version 0.5-20 or higher. Thanks to Jason Rights and Sonya Sterba, **PAVranking** function is added to investigate the influence of parcel allocation for model comparison. **permuteMeasEq** function is also updated by adding an option using modification indices
 
