@@ -76,13 +76,14 @@ _Note: The bold words represent the function names in the package_
 
 ### Parcelling
 
+* Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010; Sterba & Rights, 2016) -- **parcelAllocation**, **PAVranking**
+
 ### Miscellaneous
 
 * Use parameter estimates from a lavaan output as starting values of another analysis model -- **imposeStart**
 * Multivariate Wald statistics for one or more linear combinations of model parameters -- **wald**
 * Standardize an OpenMx result given the RAM objective is used -- **standardizeMx**
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
-* Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010; Sterba & Rights, 2016) -- **parcelAllocation**, **PAVranking**
 * Randomly split samples into two different halves -- **splitSample**
 * Find model-implied means and covariances among factors -- **impliedFactorStat**
 * Estimate standardized factor loadings given a coefficient alpha when factor loadings are equally constrained (tau-equivalence) -- **loadingFromAlpha**
@@ -91,8 +92,3 @@ _Note: The bold words represent the function names in the package_
 * Convenience function to generate nonnormal data using Vale and Maurelli (1983) method -- **mvrnonnorm**
 * Test whether models are equivalent or nested -- **net**
 * Correct standard errors in the presence of spatial autocorrelation using Moran's I -- **spatialCorrect**
-
-## Future improvement in a shortlist
-
-* Checking whether a specified model is identified
-* Quantifying Parsimony
