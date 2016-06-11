@@ -76,7 +76,7 @@ _Note: The bold words represent the function names in the package_
 
 ### Parcelling
 
-* Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010; Sterba & Rights, 2016) -- **parcelAllocation**, **PAVranking**
+* Parcel allocation variability investigation (Sterba, 2011; Sterba & MacCallum, 2010; Sterba & Rights, 2016) -- **parcelAllocation**, **PAVranking**, **poolMAlloc**
 
 ### Miscellaneous
 
@@ -92,3 +92,4 @@ _Note: The bold words represent the function names in the package_
 * Convenience function to generate nonnormal data using Vale and Maurelli (1983) method -- **mvrnonnorm**
 * Test whether models are equivalent or nested -- **net**
 * Correct standard errors in the presence of spatial autocorrelation using Moran's I -- **spatialCorrect**
+* Investigate the discriminant validity using Heterotrait-Monotrait Ratio -- **htmt**
