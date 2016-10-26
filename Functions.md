@@ -50,6 +50,7 @@ _Note: The bold words represent the function names in the package_
 ### Missing Data Analysis
 
 * Multiple imputation in structural equation modeling. The current function will multiply impute missing values in the data (or users can feed the imputed data directly), run lavaan on each imputed dataset, and combine the results -- **runMI**
+* Two-stage maximum likelihood in SEM. The current function will implement 2-stage ML (optionally using auxiliary variables) using lavaan to fit the model(s) in each step -- **twostage**
 * Find fractions of missing for means and variances from a data set -- **fmi**
 * Automatically handle auxiliary variables in full information maximum likelihood -- **auxiliary**
 * Bollen-Stine bootstrap with the existence of missing observations -- **bsBootMiss**
