@@ -30,7 +30,7 @@ Mauricio Garnier Villarreal
 
 ## J
 
-Terry Jorgensen
+[Terrence D. Jorgensen](http://www.uva.nl/profile/t.d.jorgensen)
 
 ## L
 
