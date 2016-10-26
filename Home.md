@@ -6,7 +6,11 @@ The goal of this package is to collect useful functions for structural equation 
 
 ### [26 October 2016] Latest Update: semTools, Version 0.4-14
 
-Version 0.4-14 of _semTools_ assimilates _lavaan_'s most recent internal changes, so it requires at least _lavaan_ version 0.5-22 (and therefore R >= 3.1). A new function, provided by Terrence D. Jorgensen, is available: **twostage**, along with lavaan wrappers **lavaan.2stage**, **cfa.2stage**, **sem.2stage**, and **growth.2stage**. These functions implement 2-stage ML estimation to handle missing continuous data. You can read the details in:
+Version 0.4-14 of _semTools_ assimilates _lavaan_'s most recent internal changes, so it requires at least _lavaan_ version 0.5-22 (and therefore R >= 3.1). Two new functions, provided by Terrence D. Jorgensen, are available: **chisqSmallN** and **twostage**, along with lavaan wrappers **lavaan.2stage**, **cfa.2stage**, **sem.2stage**, and **growth.2stage**. The first calculates a small-sample correction to the chi-squared test of model fit, as described in:
+
+Nevitt, J., & Hancock, G. R. (2004). Evaluating small sample approaches for model test statistics in structural equation modeling. _Multivariate Behavioral Research, 39_(3), 439-478. doi:10.1207/S15327906MBR3903_3
+
+The latter functions implement 2-stage ML estimation to handle missing continuous data. You can read the details in:
 
 Savalei, V., & Bentler, P. M. (2009). A two-stage approach to missing data: Theory and application to auxiliary variables. _Structural Equation Modeling, 16_(3), 477-497. doi:10.1080/10705510903008238
 
