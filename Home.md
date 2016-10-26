@@ -21,7 +21,7 @@ A bug was fixed in the **permuteMeasEq** function, but there is still a known is
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
 
 ## Maintainers
-[Terrence D. Jorgensen](http://www.uva.nl/profile/t.d.jorgensen)
+[Terrence D. Jorgensen](http://www.uva.nl/profile/t.d.jorgensen) (primary maintainer)
 
 [Sunthud Pornprasertmanit](http://www.sunthud.com/)
 
@@ -44,7 +44,7 @@ Make sure that you have the lavaan package in your personal library and then cop
 
 Note that **latestVersion** is the appropriate number of the latest version. For example, **"semTools_0.4-14.tar.gz"** is used.
 
-Please report any bugs or send any suggestions to Terrence D. Jorgensen by [email](mailto:TJorgensen314@gmail.com).
+Please report any bugs or send any suggestions to Terrence D. Jorgensen by [email](mailto:TJorgensen314@gmail.com). 
 
 ## Citations
 
