@@ -17,16 +17,6 @@ A known issue with **twostage** is that the Satorra-Bentler scaled test statisti
 A bug was fixed in the **permuteMeasEq** function, but there is still a known issue that will be fixed in the next update to _semTools_. Windows users who try to use the parallel-computing options in **permuteMeasEq** will receive an error because the objects in the global environment are not available on the SOCK clusters. Mac and Linux users will not receive an error if they use Fork clusters or the "multicore" option because the clusters will have access to the global environment.
 
 
-### [June 10, 2016] Latest Update: semTools, Version 0.4-12
-
-This version is available in CRAN. The lavaan package changes the elements in parameter table. Thus, some functions were edited according to the changes. Importantly, **runMI** did not provide correct results in the combination of lavaan 0.5-20 and semTools 0.4-11 or lower. This version fixes the problem, as well as providing the correct results with the presence of exogenous variables. The asymptotic covariance matrix is also added in the multiply-imputed result so **lavWaldTest** in lavaan or **wald** in semTools can be used to implement multivariate Wald test. Furthermore, users can run nested model comparison between two multiply-imputed results using **anova**. It provides the comparison results using method similar to tests of absolute fit (i.e., LMRR, MR, Mplus, and naive methods). However, the accuracy of the methods has not been investigated yet. The other functions that are fixed based on the change in parameter table are **efa**, **longInvariance**, **measurementInvariance**, **measurementInvarainceCat**, **auxiliary**, **partialInvariance**, **partialInvarianceCat**, and **imposeStart**. 
-
-Two new functions are introduced in this version. Thanks to Jason Rights and Sonya Sterba, **poolMAlloc** provides a method to pool results from different parcel allocations. Thanks to Ylenio Longo, **htmt** is used to assess discriminant validity using heterotrait-monotrait ratio. **permuteMeasEq** is also updated, such as adding the _datafun_ argument to manipulate data before analyzing a model.
-
-### [February, 29, 2016] Latest Update: semTools, Version 0.4-11
-
-This version is available in CRAN. The lavaan package changes its internal structure. This version changes some functions in order to make it compatible with lavaan version 0.5-20 or higher. Thanks to Jason Rights and Sonya Sterba, **PAVranking** function is added to investigate the influence of parcel allocation for model comparison. **permuteMeasEq** function is also updated by adding an option using modification indices
-
 ## Developers
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
 
