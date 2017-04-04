@@ -2,26 +2,21 @@
 
 _Note: The bold words represent the function names in the package_
 
-### Script Translator
-
-* Translate LISREL syntax to lavaan parameter table with an option to analyze data directly -- **lisrel2lavaan**
-
 ### Output Handling
 
 * Copy the attributes of the _lavaan_ object into the clipboard, which can be pasted in other programs such as Excel -- **clipboard**
 * Save the attributes of the _lavaan_ object into a file -- **saveFile**
 * Compare fit measures across multiple nested or nonnested lavaan outputs -- **compareFit**
 
-### Data Diagnosis
+### Diagnose and Generate Non-Normal Data
 
 * Univariate skewness and excessive kurtosis -- **skew**, **kurtosis**
 * Mardia's multivariate skewness and kurtosis -- **mardiaSkew**, **mardiaKurtosis**
+* Convenience function to generate nonnormal data using Vale and Maurelli (1983) method -- **mvrnonnorm**
 
 ### Model Fit Evaluation
 
-* Calculate fit measures for an Mx model result -- **fitMeasuresMx**
-* Calculate a null model given a data set using OpenMx -- **nullMx**
-* Calculate a saturate model given a data set using OpenMx -- **saturateMx**
+* $(\Delta)\chi^2$ test statistic adjusted for small sample size -- **chisqSmallN**
 * Calculate more fit indices: Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), Hannan-Quinn Information Criterion (HQC), and the RMSEA of the null model -- **moreFitIndices**, **nullRMSEA**
 * Model evaluation method provided by Satorra, Saris, & van der Weld (2009) that uses modification indices and the power of modification indices -- **miPowerFit**
 * Test each constraint that defines the differences between nested models -- **singleParamTest**
@@ -49,12 +44,12 @@ _Note: The bold words represent the function names in the package_
 
 ### Missing Data Analysis
 
+* Automatically add auxiliary variables to a lavaan model using full information maximum likelihood -- **auxiliary**
 * Multiple imputation in structural equation modeling. The current function will multiply impute missing values in the data (or users can feed the imputed data directly), run lavaan on each imputed dataset, and combine the results -- **runMI**
 * Two-stage maximum likelihood in SEM. The current function will implement 2-stage ML (optionally using auxiliary variables) using lavaan to fit the model(s) in each step -- **twostage**
 * Find fractions of missing for means and variances from a data set -- **fmi**
-* Automatically handle auxiliary variables in full information maximum likelihood -- **auxiliary**
-* Bollen-Stine bootstrap with the existence of missing observations -- **bsBootMiss**
-* Principal component method to reduce the number of auxiliary variables -- **quark**
+* Model-based (Bollen-Stine) bootstrap with the existence of missing observations -- **bsBootMiss**
+* Principal component method to reduce the number of auxiliary variables -- **quark**, **combinequark**
 
 ### Latent Interaction
 
@@ -69,6 +64,7 @@ _Note: The bold words represent the function names in the package_
 
 * Fitting an unrotated EFA model -- **efaUnrotate**
 * Orthogonal or oblique rotating the standardized loadings obtained from the unrotated solution -- **orthRotate**, **oblqRotate**, and **funRotate** 
+* Identify the number of factors to extract based on the Empirical Kaiser Criterion (EKC)
 
 ### Reliability of a Composite Score
 
@@ -82,15 +78,10 @@ _Note: The bold words represent the function names in the package_
 ### Miscellaneous
 
 * Use parameter estimates from a lavaan output as starting values of another analysis model -- **imposeStart**
-* Multivariate Wald statistics for one or more linear combinations of model parameters -- **wald**
-* Standardize an OpenMx result given the RAM objective is used -- **standardizeMx**
 * Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012) -- **monteCarloMed**
 * Randomly split samples into two different halves -- **splitSample**
-* Find model-implied means and covariances among factors -- **impliedFactorStat**
 * Estimate standardized factor loadings given a coefficient alpha when factor loadings are equally constrained (tau-equivalence) -- **loadingFromAlpha**
 * Calculate Tukey's WSD post-hoc test for multiple group means comparison -- **tukeySEM**
 * Generate data based on the Kaiser-Dickman (1962) algorithm -- **kd**
-* Convenience function to generate nonnormal data using Vale and Maurelli (1983) method -- **mvrnonnorm**
-* Test whether models are equivalent or nested -- **net**
-* Correct standard errors in the presence of spatial autocorrelation using Moran's I -- **spatialCorrect**
+* Test whether models estimated with ML are equivalent or nested -- **net**
 * Investigate the discriminant validity using Heterotrait-Monotrait Ratio -- **htmt**
