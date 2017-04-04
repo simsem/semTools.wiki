@@ -16,7 +16,7 @@ _Note: The bold words represent the function names in the package_
 
 ### Model Fit Evaluation
 
-* $(\Delta)\chi^2$ test statistic adjusted for small sample size -- **chisqSmallN**
+* chi-squared test statistic (or difference) adjusted for small sample size -- **chisqSmallN**
 * Calculate more fit indices: Gamma Hat (GFI\*), Adjusted Gamma Hat (AGFI\*), Corrected Akaike Information Criterion (AICc), Stochastic Information Criterion (SIC), Corrected Bayesian Information Criterion (BIC\*), Hannan-Quinn Information Criterion (HQC), and the RMSEA of the null model -- **moreFitIndices**, **nullRMSEA**
 * Model evaluation method provided by Satorra, Saris, & van der Weld (2009) that uses modification indices and the power of modification indices -- **miPowerFit**
 * Test each constraint that defines the differences between nested models -- **singleParamTest**
