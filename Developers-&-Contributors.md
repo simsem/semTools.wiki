@@ -38,6 +38,8 @@ Ylenio Longo
 
 ## M
 
+Maxwell Mansolf
+
 [Ed Merkle](http://faculty.missouri.edu/~merklee/)
 
 Patrick Miller
