@@ -4,30 +4,32 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
-### [26 October 2016] Latest Update: semTools, Version 0.4-14
+### [1 July 2018] Latest Update: semTools, Version 0.5-0
 
-Version 0.4-14 of _semTools_ assimilates _lavaan_'s most recent internal changes, so it requires at least _lavaan_ version 0.5-22 (and therefore R >= 3.1). Two new functions, provided by Terrence D. Jorgensen, are available: **chisqSmallN** and **twostage**, along with lavaan wrappers **lavaan.2stage**, **cfa.2stage**, **sem.2stage**, and **growth.2stage**. The first calculates a small-sample correction to the chi-squared test of model fit, as described in:
+Version 0.5-0 of _semTools_ has been released on [CRAN](https://CRAN.R-project.org/package=semTools), which assimilates _lavaan_'s most recent internal changes (therefore requiring at least _lavaan_ version 0.6-1), adds some minor features to a few existing functions, and fixes some bugs. 
 
-Nevitt, J., & Hancock, G. R. (2004). Evaluating small sample approaches for model test statistics in structural equation modeling. _Multivariate Behavioral Research, 39_(3), 439-478. doi:10.1207/S15327906MBR3903_3
+The biggest change in this version is the re-design of the `runMI()` function, which no longer produces an object of class `lavaanStar` (that object class is no longer supported), which inherited from class `lavaan`.  It now produces an object of class `lavaan.mi`, which inherits from lavaan's new `lavaanList` class (see the `?lavaanList` help page for details). The reasons to redesign `runMI()` include:
 
-The latter functions implement 2-stage ML estimation to handle missing continuous data. You can read the details in:
+- The user was required to choose among available methods for pooling the chi-squared test statistic when fitting the model, and the baseline model was also fit so that incremental fit indices (e.g., CFI and TLI) could be calculated.  This lead to more frequent convergence problems.
+- The `lavaanStar` class could inadvertently mislead users into thinking that certain results were available from multiple imputations that were not.  For example, the `modindices()` function would return modification indices for the first imputation, but those were not appropriately pooled statistics.
 
-Savalei, V., & Bentler, P. M. (2009). A two-stage approach to missing data: Theory and application to auxiliary variables. _Structural Equation Modeling, 16_(3), 477-497. doi:10.1080/10705510903008238
+The new `runMI()` no longer includes the `chi=` argument, because those options have been moved to an `anova()` method written for `lavaan.mi` objects.  Additional methods have been written: see the `class?lavaan.mi` help page for a list of methods and details about their use.  Additionally, appropriately pooled modification indices and (S)EPCs are now available for multiple imputations (via `modindices.mi()`), as well as a general score test via `lavTestScore.mi()`.
 
-Savalei, V., & Falk, C. F. (2014). Robust two-stage approach outperforms robust full information maximum likelihood with incomplete nonnormal data. _Structural Equation Modeling, 21_(2), 280-302. doi:10.1080/10705511.2014.882692
+The `parcelAllocation()` has also been redesigned with new arguments to improve its flexibility and ease of use.  Users are now required to provide lavaan syntax not only for the parcel-level model, but also for the item-level model.  This allows parcel allocation to be automatically detected, no longer requiring users to provide a list of item-to-parcel assignments (see new examples on the help page).  
 
-A known issue with **twostage** is that the Satorra-Bentler scaled test statistic of model fit appears too large. Although the formulas appear correct in the source code, there may be an undiscovered bug. For now, only use the residual-based test statistic of model fit, which assumes normally distributed data. Future versions of _semTools_ might also make alternative fit indices available, but for now the user must calculate them manually. The baseline model is available in the fitted model object, so incremental fit indices such as CFI and TLI can be computed.
+The OpenMx enhancements in previous versions of semTools are obsolete now that OpenMx provides fit indices and standardized paths, so they have been removed.  However, `standardizeMx()` is still available (temporarily deprecated) to provide standardized mean-structure parameters, until the OpenMx maintainers add that feature to `OpenMx::mxStandardizeRAMpaths()`.
 
-A bug was fixed in the **permuteMeasEq** function, but there is still a known issue that will be fixed in the next update to _semTools_. Windows users who try to use the parallel-computing options in **permuteMeasEq** will receive an error because the objects in the global environment are not available on the SOCK clusters. Mac and Linux users will not receive an error if they use Fork clusters or the "multicore" option because the clusters will have access to the global environment.
+`measurementInvariance()` and `measurementInvarianceCat()` now require users to name all arguments passed to `cfa()`, including the first argument: `model=`.  This is to prevent errors that occurred when some previous users had passed arguments in a different order than expected, which should not be a limitation.
 
+Please report any issues on the lavaan Google forum or on the GitHub issues site: https://github.com/simsem/semTools/issues
 
 ## Developers
-Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers.
+Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers and contributors.
 
 ## Maintainers
 [Terrence D. Jorgensen](http://www.uva.nl/profile/t.d.jorgensen) (primary maintainer)
 
-[Sunthud Pornprasertmanit](http://www.sunthud.com/)
+[Sunthud Pornprasertmanit](http://www.sunthud.com/) (past maintainer)
 
 Patrick Miller
 
@@ -52,9 +54,17 @@ Please report any bugs or send any suggestions to Terrence D. Jorgensen by [emai
 
 ## Citations
 
-We think that the development of the package is a collaborative work. The maintainers cannot take the credits of others' contributions. If it is possible to cite a paper working on the development of the function, please cite it. Otherwise, please use the following citation:
+The maintainer and _primary_ contributors to this package are listed as authors, but this
+package is a collaborative work. The maintainer(s) cannot take credit for others'
+contributions. Whenever possible, please cite the paper(s) associated with the
+development of a particular function (e.g., `permuteMeasEq` or `parcelAllocation`), listed in
+the **References** section of its associated help page.  Otherwise, please use the following
+citation for the package as a whole:
 
-semTools Contributors. (2016). _semTools: Useful tools for structural equation modeling._ R package version 0.4-14. Retrived from http://cran.r-project.org/web/packages/semTools/index.html
+  Jorgensen, T. D., Pornprasertmanit, S., Schoemann, A. M., & Rosseel, Y. (2018).
+  semTools: Useful tools for structural equation modeling. R package version 0.5-0.
+  Retrieved from https://CRAN.R-project.org/package=semTools
+
 
 ## Materials
 
