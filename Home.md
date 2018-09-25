@@ -4,6 +4,28 @@ The goal of this package is to collect useful functions for structural equation 
 
 ## Announcement
 
+### [25 September 2018] Latest Update: semTools, Version 0.5-1
+
+Version 0.5-1 of _semTools_ has been released on [CRAN](https://CRAN.R-project.org/package=semTools), which requires at least _lavaan_ version 0.6-3.  In addition to fixing some bugs, the major changes in this version include:
+
+- The formerly deprecated `lisrel2lavaan()` function has been removed from _semTools_
+- the `compareFit()` function now accepts `lavaan.mi` objects returned by `runMI()`
+- For `lavaan.mi` objects returned by `runMI()`, the `anova()` method has been updated to behave more like lavaan's `anova()` method:
+    - more than 2 nested models can be compared
+    - fit indices are no longer an option, and must be requested using the `fitMeasures()` method
+- Given the previous addition of score-test functions `modIndices.mi()` and `lavTestScore.mi()` for `lavaan.mi` objects (parallel to `modIndices()` and `lavTestScore()` for `lavaan` objects), the remaining "trilogy" of tests in lavaan (`lavTestLRT()` and `lavTestWald()`) now have parallel functions for `lavaan.mi` objects: `lavTestLRT.mi()` and `lavTestWald.mi()`
+    - `lavTestWald.mi()` implements what was formerly available in using `anova(..., test = "D1")`
+    - `lavTestLRT.mi()` implements what was formerly available in using `anova(..., test = "D3")`
+    - `lavTestLRT.mi()` cannot compare more than 2 nested models. The `anova()` method internally calls the `compareFit()` function to compare multiple `lavaan.mi` objects.
+    - For all 3 tests (score, Wald, and LRT), the "D2" pooling method is an option, and there is a newly public function `calculate.D2()` that can be used to pool any set of Wald chi-squared or *z* statistics.
+- The `runMI()` function can now be applied to multilevel SEMs that can be fitted with `lavaan()`
+    - Known issue ([#39](https://github.com/simsem/semTools/issues/39)): `fitted()` and `resid()` methods will not yet work in models with both multiple levels and multiple groups. This will be resolved in a future version.
+- The 3 functions `measurementInvariance()`, `measurementInvarianceCat()`, and `longInvariance()` have been deprecated, redirecting users to the new `measEq.syntax()` function. It is much more general, capable of combining features of all 3 deprecated functions without their restrictions.
+    - The function's primary purpose is writing syntax that users can read and edit.
+    - The fitting of a model is optional, and fitting multiple models is not (yet) automated. See the `?measEq.syntax` help-page examples for how to fit and compare several levels of invariance.
+    - Find many more details [posted on the lavaan forum](https://groups.google.com/d/msg/lavaan/oKwP0_6-i1g/i0jGCU-LBwAJ) (the Google group).
+
+
 ### [1 July 2018] Latest Update: semTools, Version 0.5-0
 
 Version 0.5-0 of _semTools_ has been released on [CRAN](https://CRAN.R-project.org/package=semTools), which assimilates _lavaan_'s most recent internal changes (therefore requiring at least _lavaan_ version 0.6-1), adds some minor features to a few existing functions, and fixes some bugs. 
@@ -40,17 +62,13 @@ The project is still under development. The package can be installed by copying 
 
     install.packages("semTools")
 
-If you are interested in the source code, please click the code tab. You may install the recently developed test version by downloading the latest version from the following link into the current R directory:
+If you are interested in the source code, please click the code tab. You may install the latest development version using the `devtools` package:
 
-    [https://github.com/simsem/semTools/tree/master/builds](https://github.com/simsem/semTools/tree/master/builds) 
-
-Make sure that you have the lavaan package in your personal library and then copy the following line into R:
-
-    install.packages("semTools_latestVersion.tar.gz", repos = NULL, type = "source")
+    `devtools::install_github("simsem/semTools/semTools")`
 
 Note that **latestVersion** is the appropriate number of the latest version. For example, **"semTools_0.4-14.tar.gz"** is used.
 
-Please report any bugs or send any suggestions to Terrence D. Jorgensen by [email](mailto:TJorgensen314@gmail.com). 
+Please report any bugs or send any suggestions (e.g., feature requests) on [the Issues page](https://github.com/simsem/semTools/issues).
 
 ## Citations
 
@@ -62,7 +80,7 @@ the **References** section of its associated help page.  Otherwise, please use t
 citation for the package as a whole:
 
   Jorgensen, T. D., Pornprasertmanit, S., Schoemann, A. M., & Rosseel, Y. (2018).
-  semTools: Useful tools for structural equation modeling. R package version 0.5-0.
+  semTools: Useful tools for structural equation modeling. R package version 0.5-1.
   Retrieved from https://CRAN.R-project.org/package=semTools
 
 
@@ -77,4 +95,4 @@ citation for the package as a whole:
 
 ## Acknowledgement
 
-The development of _semTools_ has been supported by the University of Kansas Center for Research Methods and Data Analysis.
+The development of _semTools_ was initially supported by the University of Kansas [Center for Research Methods and Data Analysis](http://crmda.ku.edu).
