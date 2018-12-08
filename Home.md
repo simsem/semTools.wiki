@@ -57,16 +57,19 @@ Patrick Miller
 
 [Alexander Schoemann] (https://sites.google.com/site/alexandermschoemann/home)
 
-## Program
+## Installation
+
 The project is still under development. The package can be installed by copying this line into the R program:
 
-    install.packages("semTools")
+```
+install.packages("semTools")
+```
 
 If you are interested in the source code, please click the code tab. You may install the latest development version using the `devtools` package:
 
-    `devtools::install_github("simsem/semTools/semTools")`
-
-Note that **latestVersion** is the appropriate number of the latest version. For example, **"semTools_0.4-14.tar.gz"** is used.
+```
+devtools::install_github("simsem/semTools/semTools")
+```
 
 Please report any bugs or send any suggestions (e.g., feature requests) on [the Issues page](https://github.com/simsem/semTools/issues).
 
