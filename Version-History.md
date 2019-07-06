@@ -1,3 +1,5 @@
+For more recent developments in the 0.5-* family, see our [NEWS](https://github.com/simsem/semTools/blob/master/semTools/NEWS.md) file
+
 ## semTools, Version 0.5-0
 
 Version 0.5-0 of _semTools_ has been released on [CRAN](https://CRAN.R-project.org/package=semTools), which assimilates _lavaan_'s most recent internal changes (therefore requiring at least _lavaan_ version 0.6-1), adds some minor features to a few existing functions, and fixes some bugs. 
