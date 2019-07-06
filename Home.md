@@ -1,61 +1,25 @@
 # semTools: Useful tools for structural equation modeling
 
-The goal of this package is to collect useful functions for structural equation modeling in a single, easily accessible place. Everyone is invited to send functions to us and we will maintain the functions for you. Click [here](https://github.com/simsem/semTools/wiki/Functions) for the list of all current functionality of this package and the near future development.
+The goal of this package is to collect useful functions for structural equation modeling in a single, easily accessible place. Everyone is invited to send functions to us and we will maintain the functions for you. 
 
-## Announcement
+- Click [here](https://github.com/simsem/semTools/wiki/Functions) for the list of all current functionality of this package and the near future development.
+- Click [here](https://github.com/simsem/semTools/blob/master/semTools/NEWS.md) for NEWS about the most recent additions to the development and [CRAN](https://cran.r-project.org/package=semTools) versions.
 
-### [25 September 2018] Latest Update: semTools, Version 0.5-1
-
-Version 0.5-1 of _semTools_ has been released on [CRAN](https://CRAN.R-project.org/package=semTools), which requires at least _lavaan_ version 0.6-3.  In addition to fixing some bugs, the major changes in this version include:
-
-- The formerly deprecated `lisrel2lavaan()` function has been removed from _semTools_
-- the `compareFit()` function now accepts `lavaan.mi` objects returned by `runMI()`
-- For `lavaan.mi` objects returned by `runMI()`, the `anova()` method has been updated to behave more like lavaan's `anova()` method:
-    - more than 2 nested models can be compared
-    - fit indices are no longer an option, and must be requested using the `fitMeasures()` method
-- Given the previous addition of score-test functions `modIndices.mi()` and `lavTestScore.mi()` for `lavaan.mi` objects (parallel to `modIndices()` and `lavTestScore()` for `lavaan` objects), the remaining "trilogy" of tests in lavaan (`lavTestLRT()` and `lavTestWald()`) now have parallel functions for `lavaan.mi` objects: `lavTestLRT.mi()` and `lavTestWald.mi()`
-    - `lavTestWald.mi()` implements what was formerly available in using `anova(..., test = "D1")`
-    - `lavTestLRT.mi()` implements what was formerly available in using `anova(..., test = "D3")`
-    - `lavTestLRT.mi()` cannot compare more than 2 nested models. The `anova()` method internally calls the `compareFit()` function to compare multiple `lavaan.mi` objects.
-    - For all 3 tests (score, Wald, and LRT), the "D2" pooling method is an option, and there is a newly public function `calculate.D2()` that can be used to pool any set of Wald chi-squared or *z* statistics.
-- The `runMI()` function can now be applied to multilevel SEMs that can be fitted with `lavaan()`
-    - Known issue ([#39](https://github.com/simsem/semTools/issues/39)): `fitted()` and `resid()` methods will not yet work in models with both multiple levels and multiple groups. This will be resolved in a future version.
-- The 3 functions `measurementInvariance()`, `measurementInvarianceCat()`, and `longInvariance()` have been deprecated, redirecting users to the new `measEq.syntax()` function. It is much more general, capable of combining features of all 3 deprecated functions without their restrictions.
-    - The function's primary purpose is writing syntax that users can read and edit.
-    - The fitting of a model is optional, and fitting multiple models is not (yet) automated. See the `?measEq.syntax` help-page examples for how to fit and compare several levels of invariance.
-    - Find many more details [posted on the lavaan forum](https://groups.google.com/d/msg/lavaan/oKwP0_6-i1g/i0jGCU-LBwAJ) (the Google group).
-
-
-### [1 July 2018] Latest Update: semTools, Version 0.5-0
-
-Version 0.5-0 of _semTools_ has been released on [CRAN](https://CRAN.R-project.org/package=semTools), which assimilates _lavaan_'s most recent internal changes (therefore requiring at least _lavaan_ version 0.6-1), adds some minor features to a few existing functions, and fixes some bugs. 
-
-The biggest change in this version is the re-design of the `runMI()` function, which no longer produces an object of class `lavaanStar` (that object class is no longer supported), which inherited from class `lavaan`.  It now produces an object of class `lavaan.mi`, which inherits from lavaan's new `lavaanList` class (see the `?lavaanList` help page for details). The reasons to redesign `runMI()` include:
-
-- The user was required to choose among available methods for pooling the chi-squared test statistic when fitting the model, and the baseline model was also fit so that incremental fit indices (e.g., CFI and TLI) could be calculated.  This lead to more frequent convergence problems.
-- The `lavaanStar` class could inadvertently mislead users into thinking that certain results were available from multiple imputations that were not.  For example, the `modindices()` function would return modification indices for the first imputation, but those were not appropriately pooled statistics.
-
-The new `runMI()` no longer includes the `chi=` argument, because those options have been moved to an `anova()` method written for `lavaan.mi` objects.  Additional methods have been written: see the `class?lavaan.mi` help page for a list of methods and details about their use.  Additionally, appropriately pooled modification indices and (S)EPCs are now available for multiple imputations (via `modindices.mi()`), as well as a general score test via `lavTestScore.mi()`.
-
-The `parcelAllocation()` has also been redesigned with new arguments to improve its flexibility and ease of use.  Users are now required to provide lavaan syntax not only for the parcel-level model, but also for the item-level model.  This allows parcel allocation to be automatically detected, no longer requiring users to provide a list of item-to-parcel assignments (see new examples on the help page).  
-
-The OpenMx enhancements in previous versions of semTools are obsolete now that OpenMx provides fit indices and standardized paths, so they have been removed.  However, `standardizeMx()` is still available (temporarily deprecated) to provide standardized mean-structure parameters, until the OpenMx maintainers add that feature to `OpenMx::mxStandardizeRAMpaths()`.
-
-`measurementInvariance()` and `measurementInvarianceCat()` now require users to name all arguments passed to `cfa()`, including the first argument: `model=`.  This is to prevent errors that occurred when some previous users had passed arguments in a different order than expected, which should not be a limitation.
-
-Please report any issues on the lavaan Google forum or on the GitHub issues site: https://github.com/simsem/semTools/issues
+Please report any issues on the `lavaan` [Google forum](https://groups.google.com/d/forum/lavaan) or by opening an [issue](https://github.com/simsem/semTools/issues) on GitHub.
 
 ## Developers
+
 Everyone is invited to be a developer! [Here](https://github.com/simsem/semTools/wiki/Developers) is the list of current developers and contributors.
 
 ## Maintainers
+
 [Terrence D. Jorgensen](http://www.uva.nl/profile/t.d.jorgensen) (primary maintainer)
 
 [Sunthud Pornprasertmanit](http://www.sunthud.com/) (past maintainer)
 
-Patrick Miller
+[Alexander Schoemann](https://sites.google.com/site/alexandermschoemann/home) (frequent contributor)
 
-[Alexander Schoemann] (https://sites.google.com/site/alexandermschoemann/home)
+[Yves Rosseel](http://lavaan.ugent.be/) (frequent contributor, maintains `lavaan`)
 
 ## Installation
 
@@ -98,4 +62,4 @@ citation for the package as a whole:
 
 ## Acknowledgement
 
-The development of _semTools_ was initially supported by the University of Kansas [Center for Research Methods and Data Analysis](http://crmda.ku.edu).
+The development of `semTools` was initially supported by the University of Kansas [Center for Research Methods and Data Analysis](http://crmda.ku.edu).
