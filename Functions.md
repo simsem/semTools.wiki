@@ -76,6 +76,7 @@
 
 ### Miscellaneous
 
+* `plausibleValues()`: Draw a distribution of plausible values of factor scores, to be treated as multiple imputations.
 * `imposeStart()`: Use parameter estimates from a lavaan output as starting values of another analysis model
 * `monteCarloMed()`: Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012)
 * `splitSample()`: Randomly split samples into two different halves: a training and a (cross-)validation sample
