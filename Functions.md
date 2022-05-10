@@ -67,8 +67,8 @@
 
 ### Reliability of a Composite Score
 
-* `reliability()` (and `reliabiltyL2()` for a higher-order factor): Reliability of unweighted summed score for each latent variable using coefficient alpha, coefficient omega (Raykov, 2001), hierarchical omega (McDonald, 1999), averaged total variance extracted. Items could be continuous or categorical (Green & Yang, 2009)
-* `maximalRelia()`: Maximal reliability, which is the reliability of weighted summed scores such that the weights provide the maximum value of reliability (Li, 1997)
+* `compRelSEM()`: Reliability of unit-weighted composites (e.g., sum scores or scale means) per construct. Also available for multidimensional, multilevel, and higher-order constructs, measured by continuous or categorical indicators (when enabled by `lavaan`). Former functions `reliability()` and `reliabiltyL2()` are now deprecated.
+* `maximalRelia()`: Maximal reliability, which is the reliability of weighted summed scores such that the weights provide the maximum value of reliability (Li, 1997).
 
 ### Parcelling
 
@@ -78,7 +78,7 @@
 
 * `plausibleValues()`: Draw a distribution of plausible values of factor scores, to be treated as multiple imputations.
 * `imposeStart()`: Use parameter estimates from a lavaan output as starting values of another analysis model
-* `monteCarloMed()`: Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012)
+* `monteCarloCI()`: Mediation analysis using the Monte Carlo method (Selig & Preacher, 2012)
 * `splitSample()`: Randomly split samples into two different halves: a training and a (cross-)validation sample
 * `loadingFromAlpha()`: Estimate standardized factor loadings given a coefficient alpha when factor loadings are equally constrained (tau-equivalence)
 * `tukeySEM()`: Calculate Tukey's WSD post-hoc test for multiple group means comparison
