@@ -29,10 +29,10 @@ The project is still under development. The package can be installed by copying 
 install.packages("semTools")
 ```
 
-If you are interested in the source code, please click the code tab. You may install the latest development version using the `devtools` package:
+If you are interested in the source code, please click the code tab. You may install the latest development version using the `remotes` package:
 
 ```
-devtools::install_github("simsem/semTools/semTools")
+remotes::install_github("simsem/semTools/semTools")
 ```
 
 Please report any bugs or send any suggestions (e.g., feature requests) on [the Issues page](https://github.com/simsem/semTools/issues).
