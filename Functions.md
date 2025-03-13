@@ -43,8 +43,6 @@
 ### Missing Data Analysis
 
 * `auxiliary()`: Automatically add auxiliary variables to a lavaan model using full information maximum likelihood
-* `runMI()`: Fit structural equation models to multiply imputed data. The current function can optionally multiply impute missing values in the data, or users can feed the imputed data directly, which is recommended for users to have more control over the imputation process. The model is then fitted to each imputed dataset using `lavaanList()`, and results are returned in a `lavaan.mi` object. Methods for `lavaan.mi` objects are available to pool standard results (see a list on the `class?lavaan.mi` help page).
-* `lavTestScore.mi()` and `modindices.mi()`: Analogous to `lavTestScore()` and `modindices()` in the `lavaan` package, but for pooling results across multiple imputations (i.e., for `lavaan.mi` objects)
 * `twostage()`: Two-stage maximum likelihood in SEM. The current function will implement 2-stage ML (optionally using auxiliary variables) using lavaan to fit the model(s) in each step
 * `fmi()`: Find fractions of missing information (FMI) for summary statistics (means and (co)variances of continuous variables, thresholds and polychoric/polyserial correlations of ordered variables) from a single incomplete data set (using `missing = "FIML"`) or a list of imputed data sets
 * `bsBootMiss()`: Model-based (Bollen-Stine) bootstrap with incomplete data
@@ -58,12 +56,6 @@
 * `probe2WayRC()`: Probing two-way latent interaction with residual centering
 * `probe3WayRC()`: Probing three-way latent interaction with residual centering
 * `plotProbe()`: Plot the simple intercepts and slopes of latent interaction
-
-### Exploratory Factor Analysis (EFA)
-
-* `efaUnrotate()`: Fitting an unrotated EFA model as a `lavaan` model
-* `orthRotate()`, `oblqRotate()`, and `funRotate()`: Orthogonal or oblique rotation of standardized loadings obtained from the unrotated solution fitted by `efaUnrotate()`
-* `ekc()`: Identify the number of factors to extract based on the Empirical Kaiser Criterion (EKC)
 
 ### Reliability of a Composite Score
 
@@ -85,3 +77,4 @@
 * `kd()`: Generate data based on the Kaiser-Dickman (1962) algorithm
 * `net()`: Test whether models estimated with ML are equivalent or nested
 * `htmt()`: Investigate the discriminant validity using Heterotrait-Monotrait Ratio
+* `ekc()`: Identify the number of factors to extract in EFA based on the Empirical Kaiser Criterion (EKC)
