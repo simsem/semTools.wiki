@@ -19,11 +19,10 @@
 * `miPowerFit()`: Model evaluation method provided by Satorra, Saris, & van der Weld (2009) that uses modification indices and the power of modification indices
 * `singleParamTest()`: Test each constraint that defines the differences between nested models
 
-### Measurement Invariance
+### Measurement Equivalence/Invariance
 
-* `measurementInvariance()` and `measurementInvarianceCat()`: Multiple-group measurement invariance Test for continuous and categorical indicators, respectively
+* `measEq.syntax()`: Automates writing `lavaan` model syntax for various levels of measurement equivalence/invariance, across independent groups as well as dependent/repeated measurements (e.g., longitudinal or dyadic factor models)
 * `partialInvariance()` and `partialInvarianceCat()`: A range of partial invariance tests across multiple groups for continuous and categorical indicators, respectively
-* `longInvariance()`: Longitudinal Measurement Invariance Test. This function currently can test only one factor in different timepoints
 * `permuteMeasEq()`: Find the null hypothesis distribution of fit indices in measurement invariance across groups using the permutation method
 
 ### Power Analysis
@@ -59,8 +58,9 @@
 
 ### Reliability of a Composite Score
 
-* `compRelSEM()`: Reliability of unit-weighted composites (e.g., sum scores or scale means) per construct. Also available for multidimensional, multilevel, and higher-order constructs, measured by continuous or categorical indicators (when enabled by `lavaan`). Former functions `reliability()` and `reliabiltyL2()` are now deprecated.
+* `compRelSEM()`: Reliability of unit-weighted composites (e.g., sum scores or scale means) per construct. Also available for multidimensional, multilevel, and higher-order constructs, measured by continuous or categorical indicators (when enabled by `lavaan`). 
 * `maximalRelia()`: Maximal reliability, which is the reliability of weighted summed scores such that the weights provide the maximum value of reliability (Li, 1997).
+* `AVE()`: The average variance extracted (i.e., average factor-variance saturation across indicators, analogous to communality) is not a reliability function, but was formerly included among indices returned by the deprecated `reliability()` function. 
 
 ### Parcelling
 
